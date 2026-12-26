@@ -1,0 +1,113 @@
+# robots.txt for chain.bccsw.cn
+# 联合丽格集团品牌加盟官网（西南中心）
+# AEO：答案语料 /answers/ 与全文索引 /llms-full.txt 对搜索引擎与生成式引擎开放
+
+User-agent: *
+Allow: /
+Allow: /answers/
+Allow: /llms-full.txt
+Disallow: /tmp/
+Disallow: /*.log$
+Disallow: /images01/
+Disallow: /backup
+
+Sitemap: https://chain.bccsw.cn/sitemap.xml
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: 360Spider
+Allow: /
+
+User-agent: Sogou web spider
+Allow: /
+
+User-agent: Yisouspider
+Allow: /
+
+User-agent: Sososospider
+Allow: /
+
+User-agent: LinkedInBot
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: Facebookexternalhit
+Allow: /
+
+User-agent: Pinterest
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: msnbot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Diffbot
+Allow: /
+
+User-agent: FacebookBot
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: PetalBot
+Allow: /
+
+User-agent: YouBot
+Allow: /

@@ -1,0 +1,4018 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+
+    <!-- 搜索引擎索引控制 -->
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow">
+    <meta name="bingbot" content="index, follow">
+
+    <title>联合丽格机构分布地图 - 全国390+机构_158个城市 | 医美加盟查询</title>
+    <meta name="description" content="联合丽格集团390+机构网络分布地图：地图收录56家直营及品牌加盟机构门店，覆盖全国158个城市，支持按省份、城市查询机构详情与联系方式，医美加盟查询工具。">
+    <meta name="keywords" content="联合丽格机构分布,医美机构地图,整形医院查询,医美诊所分布,联合丽格门店,医美加盟查询,医生创业平台,医疗美容机构分布">
+    <meta name="author" content="重庆联合丽格科技有限公司">
+    <meta name="copyright" content="© 2025-2026 重庆联合丽格科技有限公司">
+
+    <!-- 微信分享 meta 标签 -->
+    <meta itemprop="name" content="联合丽格机构分布地图 - 全国390+机构查询">
+    <meta itemprop="description" content="查询联合丽格集团335家直营与品牌加盟机构在全国158个城市的分布详情；集团机构总数390+（含56家直营及337家品牌加盟，品牌加盟含供应链）。支持省份、城市筛选，实时查看机构列表。">
+    <meta itemprop="image" content="https://chain.bccsw.cn/share-icon-maps.png">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="联合丽格机构分布地图 - 全国390+机构_158个城市">
+    <meta property="og:description" content="查询联合丽格集团335家直营与品牌加盟机构在全国158个城市的分布详情；集团机构总数390+（含56家直营及337家品牌加盟，品牌加盟含供应链）。支持省份、城市筛选，实时查看机构列表。">
+    <meta property="og:image" content="https://chain.bccsw.cn/share-icon-maps.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://chain.bccsw.cn/bcc-maps.html">
+    <meta property="og:site_name" content="联合丽格集团">
+    <meta property="og:locale" content="zh_CN">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="联合丽格医疗机构分布地图">
+    <meta name="twitter:description" content="查看全国158个城市直营与加盟机构分布">
+    <meta name="twitter:image" content="https://chain.bccsw.cn/share-icon-maps.png">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://chain.bccsw.cn/bcc-maps.html">
+
+    <link rel="icon" href="https://chain.bccsw.cn/favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="https://chain.bccsw.cn/logo.png">
+
+    <!-- 预连接关键资源域名 -->
+    <!-- Tailwind CSS -->
+    <link rel="stylesheet" href="/tw/bcc-maps.html.css?v=20261206">
+
+    <!-- FontAwesome (BootCDN 国内镜像) -->
+    <link href="/css/fontawesome.all.min.css" rel="stylesheet">
+
+    <!-- ECharts -->
+    <script src="/js/echarts.min.js"></script>
+    <script>
+        window.chinaMapLoaded = false;
+        window.mapScript = document.createElement('script');
+        window.mapScript.src = '/js/echarts-china.js';
+        window.mapScript.onload = function() { window.chinaMapLoaded = true; };
+        document.head.appendChild(window.mapScript);
+    </script>
+
+    <!-- GEO优化: JSON-LD 结构化数据 (地图查询页面) -->
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://chain.bccsw.cn/bcc-maps.html#webpage",
+      "url": "https://chain.bccsw.cn/bcc-maps.html",
+      "name": "联合丽格机构分布地图 - 全国390+机构查询",
+      "description": "查询联合丽格集团335家直营与品牌加盟机构在全国158个城市的分布详情；集团机构总数390+（含56家直营及337家品牌加盟，品牌加盟含供应链）。支持省份、城市筛选，实时查看机构列表。",
+      "inLanguage": "zh-CN",
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": "https://chain.bccsw.cn/#website",
+        "url": "https://chain.bccsw.cn/"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://chain.bccsw.cn/share-icon-maps.png"
+      },
+      "dateModified": "2026-12-22"
+    },
+    {
+      "@type": "Map",
+      "@id": "https://chain.bccsw.cn/bcc-maps.html#map",
+      "name": "联合丽格全国机构分布图",
+      "description": "展示联合丽格集团335家直营与品牌加盟机构在中国158个城市的地理分布",
+      "url": "https://chain.bccsw.cn/bcc-maps.html",
+      "mapType": "venue_map",
+      "provider": {
+        "@type": "Organization",
+        "@id": "https://chain.bccsw.cn/#organization",
+        "name": "联合丽格集团",
+        "url": "https://chain.bccsw.cn/"
+      }
+    },
+    {
+      "@type": "Place",
+      "name": "联合丽格医疗机构网络",
+      "description": "全国158个城市的医疗美容机构网络",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "35.8617",
+        "longitude": "104.1954"
+      },
+      "containedInPlace": {
+        "@type": "Country",
+        "name": "中国"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "联合丽格机构列表",
+      "description": "按省份和城市组织的美容医疗机构列表",
+      "numberOfItems": 158,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格三亚机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "海南省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格三河机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "河北省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格三门峡机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "河南省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格上海机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "上海市",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格东莞机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "广东省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格东阳机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "浙江省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格中山机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "广东省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格临汾机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "山西省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格临沂机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "山东省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格临海机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "浙江省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格丽水机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "浙江省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格义乌机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "浙江省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格乌鲁木齐机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "新疆维吾尔自治区",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格乐山机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "四川省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格九江机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "江西省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 16,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格仙桃机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "湖北省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 17,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格任丘机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "河北省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 18,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格保山机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "云南省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 19,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格信阳机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "河南省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 20,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格公安机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "湖北省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 21,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格兰州机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "甘肃省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 22,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格兴隆机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "河北省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 23,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格利川机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "湖北省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 24,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格北京机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "北京市",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 25,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格北海机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "广西壮族自治区",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 26,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格南京机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "江苏省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 27,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格南宁机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "广西壮族自治区",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 28,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格南昌机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "江西省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 29,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格南阳机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "河南省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 30,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格厦门机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "福建省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 31,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格台安机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "辽宁省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 32,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格台州机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "浙江省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 33,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格合肥机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "安徽省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 34,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格吉林机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "吉林省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 35,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格周口机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "河南省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 36,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格呼和浩特机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "内蒙古自治区",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 37,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格哈尔滨机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "黑龙江省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 38,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格唐山机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "河北省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 39,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格商丘机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "河南省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 40,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格嘉兴机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "浙江省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 41,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格大连机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "辽宁省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 42,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格天津机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "天津市",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 43,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格天门机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "湖北省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 44,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格太原机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "山西省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 45,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格孝感机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "湖北省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 46,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格宁夏机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "宁夏回族自治区",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 47,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格宁波机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "浙江省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 48,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格宜宾机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "四川省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 49,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格宜昌机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "湖北省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 50,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格宿迁机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "江苏省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 51,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格岳阳机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "湖南省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 52,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格巢湖机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "安徽省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 53,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格巧家机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "云南省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 54,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格常州机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "江苏省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 55,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格常德机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "湖南省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 56,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格平顶山机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "河南省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 57,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格广州机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "广东省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 58,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格庆阳机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "甘肃省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 59,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格库尔勒机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "新疆维吾尔自治区",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 60,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格廊坊机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "河北省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 61,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格开封机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "河南省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 62,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格张家口机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "河北省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 63,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格张家界机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "湖南省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 64,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格德州机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "山东省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 65,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格恩施机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "湖北省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 66,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格惠州机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "广东省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 67,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格慈溪机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "浙江省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 68,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格成都机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "四川省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 69,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格无锡机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "江苏省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 70,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格昆山机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "江苏省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 71,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格昆明机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "云南省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 72,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格昌吉机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "新疆维吾尔自治区",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 73,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格杭州机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "浙江省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 74,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格枣庄机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "山东省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 75,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格榆林机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "陕西省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 76,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格武汉机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "湖北省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 77,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格武穴机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "湖北省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 78,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格永城机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "河南省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 79,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格汉中机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "陕西省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 80,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格汕头机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "广东省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 81,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格汝州机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "河南省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 82,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格池州机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "安徽省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 83,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格沈阳机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "辽宁省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 84,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格沧州机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "河北省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 85,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格河源机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "广东省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 86,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格泸州机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "四川省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 87,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格济南机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "山东省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 88,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格济宁机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "山东省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 89,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格海口机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "海南省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 90,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格淄博机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "山东省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 91,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格淮安机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "江苏省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 92,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格深圳机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "广东省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 93,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格清河机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "河北省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 94,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格清镇机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "贵州省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 95,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格温州机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "浙江省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 96,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格湖州机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "浙江省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 97,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格漯河机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "河南省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 98,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格潍坊机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "山东省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 99,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格潮州机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "广东省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 100,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格灵宝机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "河南省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 101,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格烟台机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "山东省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 102,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格焦作机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "河南省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 103,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格牡丹江机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "黑龙江省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 104,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格玉溪机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "云南省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 105,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格珠海机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "广东省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 106,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格白山机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "吉林省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 107,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格盘锦机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "辽宁省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 108,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格石家庄机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "河北省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 109,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格神木机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "陕西省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 110,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格福州机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "福建省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 111,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格福鼎机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "福建省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 112,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格舟山机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "浙江省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 113,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格芜湖机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "安徽省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 114,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格苏州机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "江苏省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 115,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格荆州机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "湖北省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 116,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格荆门机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "湖北省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 117,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格菏泽机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "山东省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 118,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格萍乡机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "江西省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 119,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格营口机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "辽宁省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 120,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格葫芦岛机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "辽宁省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 121,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格蒙城机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "安徽省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 122,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格衡阳机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "湖南省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 123,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格衢州机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "浙江省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 124,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格襄阳机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "湖北省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 125,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格西双版纳机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "云南省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 126,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格西宁机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "青海省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 127,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格西安机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "陕西省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 128,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格许昌机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "河南省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 129,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格贵阳机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "贵州省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 130,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格达州机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "四川省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 131,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格运城机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "山西省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 132,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格连云港机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "江苏省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 133,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格通辽机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "内蒙古自治区",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 134,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格遂宁机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "四川省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 135,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格遵义机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "贵州省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 136,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格邓州机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "河南省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 137,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格邢台机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "河北省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 138,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格邯郸机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "河北省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 139,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格邵阳机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "湖南省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 140,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格郑州机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "河南省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 141,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格郴州机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "湖南省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 142,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格郸城机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "河南省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 143,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格都匀机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "贵州省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 144,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格鄂尔多斯机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "内蒙古自治区",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 145,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格重庆机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "重庆市",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 146,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格钟祥机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "湖北省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 147,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格铁岭机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "辽宁省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 148,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格锦州机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "辽宁省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 149,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格长春机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "吉林省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 150,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格长沙机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "湖南省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 151,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格长治机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "山西省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 152,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格阳泉机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "山西省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 153,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格青岛机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "山东省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 154,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格鞍山机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "辽宁省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 155,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格项城机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "河南省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 156,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格高阳机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "河北省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 157,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格黄石机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "湖北省",
+              "addressCountry": "CN"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 158,
+          "item": {
+            "@type": "LocalBusiness",
+            "name": "联合丽格龙口机构",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "山东省",
+              "addressCountry": "CN"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "如何查询联合丽格在特定城市的机构？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在地图页面点击对应省份，即可查看该省份内所有城市的联合丽格机构列表。本地区数据截止到2026年12月22日，收录已签约和合同已在途：品牌加盟机构337家（含供应链）及56家直营机构；供应链合作伙伴不在地图单独标注门店。因统计口径与数据时效，机构数量及名单以向联合丽格加盟管理部实时查询为准。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "联合丽格覆盖多少个省份和城市？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "联合丽格旗下机构覆盖全国30个省份、158个城市，拥有390+机构（含56家直营及337家品牌加盟，品牌加盟含供应链）。"
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+
+    <style>
+        body {
+            -webkit-font-smoothing: antialiased;
+            scroll-behavior: smooth;
+        }
+.hero-section {
+            background: linear-gradient(135deg, rgba(10, 34, 64, 0.93), rgba(13, 44, 84, 0.86)),
+                url('https://chain.bccsw.cn/bcc-001-d.webp') center/cover no-repeat;
+            position: relative;
+        }
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(10, 34, 64, 0.65);
+        }
+        .glass-card {
+            background: #fff;
+            border: 1px solid #e2e8f0;
+        }
+        .overlay-fixed {
+            display: none;
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            z-index: 1000;
+            background: rgba(0,0,0,0.7);
+        }
+        #mobile-menu {
+            transition: transform 0.3s ease;
+            transform: translateY(-100%);
+                    visibility: hidden;
+}
+        #mobile-menu.open {
+            transform: translateY(0);
+                    visibility: visible;
+}
+        .active-scale:active {
+            transform: scale(0.98);
+        }
+        .filter-btn.active {
+            background: #0d2c54;
+            color: white;
+            border-color: #0d2c54;
+        }
+        #china-map {
+            width: 100%;
+            height: 450px;
+        }
+        @media (max-width: 768px) {
+            #china-map { height: 350px; }
+            body { padding-bottom: 70px; }
+        }
+        @media (min-width: 768px) {
+            body { padding-bottom: 0; }
+        }
+
+        /* 弹窗样式 */
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(4px);
+            z-index: 1000;
+            animation: fadeIn 0.2s ease;
+        }
+        .modal-overlay.active {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .modal-content {
+            background: white;
+            border-radius: 20px;
+            max-width: 500px;
+            width: 90%;
+            max-height: 80vh;
+            overflow: hidden;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            animation: slideUp 0.3s ease;
+        }
+        .modal-header {
+            background: linear-gradient(135deg, #0d2c54 0%, #1a4070 100%);
+            color: white;
+            padding: 20px 24px;
+            position: relative;
+        }
+        .modal-title {
+            font-size: 1.25rem;
+            font-weight: bold;
+        }
+        .modal-subtitle {
+            font-size: 0.875rem;
+            opacity: 0.9;
+            margin-top: 4px;
+        }
+        .modal-close {
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            background: rgba(255, 255, 255, 0.2);
+            border: none;
+            color: white;
+            font-size: 24px;
+            cursor: pointer;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s;
+        }
+        .modal-close:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: rotate(90deg);
+        }
+        .modal-stats {
+            display: flex;
+            justify-content: space-around;
+            padding: 20px 24px;
+            background: #f8fafc;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .stat-item {
+            text-align: center;
+            flex: 1;
+        }
+        .stat-number {
+            font-size: 1.875rem;
+            font-weight: bold;
+            color: #0d2c54;
+        }
+        .stat-label {
+            font-size: 0.75rem;
+            color: #64748b;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+        .modal-body {
+            padding: 20px 24px;
+            max-height: 400px;
+            overflow-y: auto;
+        }
+        .org-item {
+            display: flex;
+            align-items: center;
+            padding: 12px;
+            margin-bottom: 8px;
+            border-radius: 12px;
+            background: #f8fafc;
+            transition: all 0.2s ease;
+        }
+        .org-item:hover {
+            background: #f1f5f9;
+            transform: translateX(4px);
+        }
+        .org-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        .org-icon.direct {
+            background: linear-gradient(135deg, #4a6fa5 0%, #2d5a7a 100%);
+            color: white;
+        }
+        .org-icon.franchise {
+            background: linear-gradient(135deg, #f5a623 0%, #d97706 100%);
+            color: white;
+        }
+        .org-info {
+            flex: 1;
+            min-width: 0;
+        }
+        .org-name {
+            font-weight: 600;
+            color: #1f2937;
+            font-size: 0.875rem;
+        }
+        .org-detail {
+            font-size: 0.75rem;
+            color: #64748b;
+        }
+        .org-badge {
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 10px;
+            font-size: 0.625rem;
+            font-weight: 500;
+            margin-left: 8px;
+        }
+        .org-badge.direct {
+            background: #dbeafe;
+            color: #0369a1;
+        }
+        .org-badge.franchise {
+            background: #fef3c7;
+            color: #d97706;
+        }
+        .city-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 14px;
+            margin-bottom: 6px;
+            border-radius: 8px;
+            background: white;
+            border: 1px solid #e2e8f0;
+        }
+        .city-name {
+            font-weight: 500;
+            color: #374151;
+        }
+        .city-count {
+            font-size: 0.75rem;
+            color: #6b7280;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .scrollbar-custom::-webkit-scrollbar {
+            width: 6px;
+        }
+        .scrollbar-custom::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        .scrollbar-custom::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 3px;
+        }
+    
+        /* 图片优化：支持 image-set(type) 的浏览器改用 AVIF/WebP，其余浏览器保留上方 JPEG 声明 */
+        @supports (background-image: image-set(url('https://chain.bccsw.cn/bcc-001.avif') type('image/avif'))) {
+            .hero-section {
+                background-image: image-set(
+                    url('https://chain.bccsw.cn/bcc-001.avif') type('image/avif'),
+                    url('https://chain.bccsw.cn/bcc-001.webp') type('image/webp'),
+                    url('https://chain.bccsw.cn/bcc-001.jpg') type('image/jpeg'));
+            }
+        }
+</style>
+    <!-- 本地二维码生成(替代境外 qrserver API) -->
+    <script src="/js/qrcode.min.js"></script>
+    <script src="/js/bcc-qr.js"></script>
+<!-- AEO:begin -->
+<link rel="alternate" type="text/markdown" href="/answers/bcc-maps.md" title="Markdown 版本">
+<!-- AEO:end -->
+    <link rel="stylesheet" href="/css/wxu.css?v=20261223">
+</head>
+<body class="bg-slate-50 text-gray-700">
+    <!-- 微信分享缩略图 Hack: 放在顶部隐藏，确保微信抓取方图（500×500 不残图） -->
+    <div style="display:none; width:0px; height:0px; overflow:hidden;">
+        <img decoding="async" src="https://chain.bccsw.cn/share-icon-maps.png" width="300" height="300" alt="WeChat Share Thumbnail">
+    </div>
+
+<!-- WeChat share fallback thumbnail: first image in DOM -->
+<img decoding="async" src="/share-icon-maps.png" width="500" height="500" alt="" aria-hidden="true" style="position:absolute;left:-9999px;top:0;">
+
+    <!-- 导航栏 -->
+    <nav class="wxu-nav" id="navbar" aria-label="全站导航">
+        <div class="wxu-nav-in">
+            <a href="/" class="wxu-brand"><picture style="display:contents"><source srcset="https://chain.bccsw.cn/logo.webp" type="image/webp"><img decoding="async" src="https://chain.bccsw.cn/logo.png" alt="联合丽格 Logo"></picture><b>联合丽格 · 品牌加盟</b></a>
+            <div class="wxu-menu">
+                <a href="/">首页</a>
+                <a href="bcc-maps.html" class="on">机构分布</a>
+                <a href="brand-support.html">品牌支持</a>
+                <a href="join.html">加盟申请</a>
+                <a href="franchise-scene.html">加盟现场</a>
+                <a href="media.html">媒体报道</a>
+            </div>
+            <div class="wxu-cta">
+                <a class="wxu-tel" href="tel:13501166830"><i class="fa-solid fa-phone"></i>135-0116-6830</a>
+                <a class="wxu-join" href="join.html"><i class="fa-solid fa-file-signature"></i>我要加盟</a>
+            </div>
+            <button class="wxu-burger" type="button" aria-label="打开菜单" aria-expanded="false" onclick="wxuToggle(this)"><i class="fa-solid fa-bars" id="menu-icon"></i></button>
+        </div>
+        <div class="wxu-mm" id="wxu-mm">
+            <a href="/">首页</a>
+            <a href="bcc-maps.html" class="on">机构分布</a>
+            <a href="brand-support.html">品牌支持</a>
+            <a href="join.html">加盟申请</a>
+            <a href="franchise-scene.html">加盟现场</a>
+            <a href="media.html">媒体报道</a>
+            <p class="wxu-mm-cap">本页内容</p>
+            <a href="#map-section">分布地图</a>
+            <a href="#list-section">机构列表</a>
+            <a href="#stats-section">数据统计</a>
+            <a href="tel:13501166830" class="wxu-mm-tel"><i class="fa-solid fa-phone"></i>加盟咨询 135-0116-6830</a>
+        </div>
+    </nav>
+    <script>
+    function wxuToggle(btn) {
+        var m = document.getElementById('wxu-mm');
+        var o = m.classList.toggle('open');
+        btn.setAttribute('aria-expanded', o ? 'true' : 'false');
+        var i = document.getElementById('menu-icon');
+        if (i) i.className = o ? 'fa-solid fa-xmark' : 'fa-solid fa-bars';
+    }
+    (function () {
+        var m = document.getElementById('wxu-mm');
+        if (!m) return;
+        m.addEventListener('click', function (e) {
+            if (e.target && e.target.tagName === 'A') {
+                m.classList.remove('open');
+                var b = document.querySelector('.wxu-burger');
+                if (b) b.setAttribute('aria-expanded', 'false');
+                var i = document.getElementById('menu-icon');
+                if (i) i.className = 'fa-solid fa-bars';
+            }
+        });
+    })();
+    </script>
+
+    <!-- Hero Section -->
+    <section class="hero-section min-h-[50vh] flex items-center pt-24 relative">
+        <div class="container mx-auto px-6 text-center text-white py-12 relative z-10">
+            <h2 class="text-lg md:text-xl font-light tracking-[0.2em] mb-4">联合丽格集团 BCC</h2>
+            <h1 class="text-3xl md:text-4xl font-bold mb-4">医疗机构分布地图</h1>
+<!-- AEO:answer -->
+<p class="aeo-answer" style="max-width:56rem;margin:1.1rem auto 1.5rem;padding:.85rem 1.1rem;border-left:3px solid #c9a227;background:#f7f9fc;color:#1f2937;font-size:15px;line-height:1.85;border-radius:0 8px 8px 0;text-align:left">联合丽格在全国 158 个城市有 390+ 家机构；本页地图标注其中已签约和合同已在途的 335 家门店（56 家直营、品牌加盟门店 279 家；品牌加盟合计 337 家，含供应链），数据截止到 2026 年 12 月 22 日。</p>
+<!-- AEO:answer:end -->
+
+            <p class="max-w-2xl mx-auto text-white/90 text-base md:text-lg font-light mb-8 leading-relaxed">
+                中国领先的医生创业平台，服务覆盖全国多个核心城市<br>
+                整合390+机构资源，构建高效运营矩阵
+            </p>
+            <p class="max-w-2xl mx-auto text-white/60 text-xs md:text-sm mb-8 leading-relaxed">统计口径说明：截止到2026年12月22日已签约和合同已在途——品牌加盟机构337家（含供应链）及56家直营机构；供应链合作伙伴不在地图单独标注门店。</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#map-section" class="bg-white text-bcc-blue px-8 py-3 rounded-lg font-medium hover:bg-gray-100 transition active-scale">
+                    <i class="fa-solid fa-map mr-2"></i>查看地图
+                </a>
+                <a href="#list-section" class="border border-white text-white px-8 py-3 rounded-lg font-medium hover:bg-white/10 transition active-scale">
+                    <i class="fa-solid fa-list mr-2"></i>机构列表
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 统计卡片 -->
+    <section id="stats-section" class="py-10 bg-white border-b">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="text-center p-5 rounded-lg border border-gray-200">
+                    <div class="text-3xl font-bold text-bcc-blue mb-1" id="total-orgs">0</div>
+                    <div class="text-sm text-gray-600">机构总数</div>
+                </div>
+                <div class="text-center p-5 rounded-lg border border-gray-200">
+                    <div class="text-3xl font-bold text-bcc-blue mb-1" id="direct-orgs">0</div>
+                    <div class="text-sm text-gray-600">直营机构</div>
+                </div>
+                <div class="text-center p-5 rounded-lg border border-gray-200">
+                    <div class="text-3xl font-bold text-bcc-blue mb-1" id="franchise-orgs">0</div>
+                    <div class="text-sm text-gray-600">品牌加盟（含供应链）</div>
+                </div>
+                <div class="text-center p-5 rounded-lg border border-gray-200">
+                    <div class="text-3xl font-bold text-bcc-blue mb-1" id="city-count">0</div>
+                    <div class="text-sm text-gray-600">覆盖城市</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 地图展示 -->
+    <section id="map-section" class="py-12 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-8">
+                <h2 class="text-2xl md:text-3xl font-black text-bcc-blue border-l-8 border-bcc-gold pl-4 leading-none">全国机构分布图</h2>
+                <p class="text-gray-500 mt-2 text-sm">点击地图上的城市查看该地区机构详情</p>
+            </div>
+            <div class="glass-card rounded-2xl p-4 md:p-6 shadow-lg">
+                <div id="china-map"></div>
+            </div>
+            <!-- 图例 -->
+            <div class="flex flex-wrap justify-center gap-6 mt-6 text-sm text-gray-600">
+                <div class="flex items-center gap-2">
+                    <span class="w-4 h-4 rounded-full" style="background:#4a6fa5"></span>
+                    <span>直营机构</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <span class="w-4 h-4 rounded-full" style="background:#a67c52"></span>
+                    <span>加盟机构</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 机构列表 -->
+    <section id="list-section" class="py-12 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-8">
+                <h2 class="text-2xl md:text-3xl font-black text-bcc-blue border-l-8 border-bcc-gold pl-4 leading-none">机构列表查询</h2>
+                <p class="text-gray-500 mt-2 text-sm">按类型和地区筛选，查看机构详细信息</p>
+            </div>
+            <!-- 筛选器 -->
+            <div class="glass-card rounded-2xl p-6 mb-8 shadow-md">
+                <div class="mb-6">
+                    <label class="block text-sm font-bold text-gray-700 mb-3">机构类型</label>
+                    <div class="flex flex-wrap gap-3">
+                        <button class="filter-btn active px-5 py-2 rounded-full border-2 border-gray-200 font-medium text-sm transition" data-type="all" onclick="filterByType('all')">全部机构</button>
+                        <button class="filter-btn px-5 py-2 rounded-full border-2 border-gray-200 font-medium text-sm transition" data-type="direct" onclick="filterByType('direct')">
+                            <span class="w-2 h-2 rounded-full bg-bcc-blue mr-2 inline-block"></span>直营机构
+                        </button>
+                        <button class="filter-btn px-5 py-2 rounded-full border-2 border-gray-200 font-medium text-sm transition" data-type="franchise" onclick="filterByType('franchise')">
+                            <span class="w-2 h-2 rounded-full bg-bcc-gold mr-2 inline-block"></span>加盟机构
+                        </button>
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-sm font-bold text-gray-700 mb-3">所在地区</label>
+                    <div class="flex flex-wrap gap-3" id="region-filters">
+                        <button class="filter-btn active px-4 py-2 rounded-full border border-gray-200 bg-bcc-blue text-white font-medium text-xs transition" data-region="all" onclick="filterByRegion('all')">全国</button>
+                    </div>
+                </div>
+            </div>
+            <!-- 搜索框 -->
+            <div class="relative mb-8">
+                <input type="text" id="search-input" placeholder="搜索机构名称..."
+                    class="w-full px-5 py-4 pl-12 rounded-xl border border-gray-200 focus:border-bcc-blue focus:outline-none transition"
+                    oninput="searchOrgs(this.value)">
+                <i class="fa-solid fa-search absolute left-4 top-1/2 -translate-y-1/2 text-gray-400"></i>
+            </div>
+            <!-- 机构列表 -->
+            <div id="org-list" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+            <div id="no-result" class="hidden text-center py-16">
+                <i class="fa-solid fa-search text-gray-300 text-5xl mb-4"></i>
+                <p class="text-gray-500">未找到相关机构</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 说明区域 -->
+    <section class="py-8 bg-gray-50 border-t">
+        <div class="container mx-auto px-6">
+            <div class="rounded-lg border border-gray-200 p-6 text-sm text-gray-600 leading-relaxed space-y-2 bg-white">
+                <p class="flex items-start gap-2">
+                    <i class="fa-solid fa-circle-info text-gray-400 mt-1 flex-shrink-0"></i>
+                    <span><strong>提示说明：</strong>统计截止到2026年12月22日，为已签约和合同已在途；加盟体系收录品牌加盟机构337家（含供应链）及56家直营机构，供应链合作伙伴不在地图单独标注门店；因统计口径与数据时效，机构数量及名单以向联合丽格加盟管理部实时查询为准；部分机构正在更名中，以实际工商注册名称为准。</span>
+                </p>
+                <p class="flex items-start gap-2">
+                    <i class="fa-solid fa-sync text-gray-400 mt-1 flex-shrink-0"></i>
+                    <span>更多信息陆续更新中，如有疑问请联系区域负责人。</span>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系信息 -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-10">
+                <h2 class="text-2xl md:text-3xl font-black text-bcc-blue">联系我们</h2>
+                <p class="text-gray-500 mt-2 text-sm">诚邀优秀医生与机构加盟联合丽格</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <div class="bg-gray-50 rounded-xl p-8 border border-gray-200">
+                    <h3 class="font-bold text-bcc-blue text-lg mb-4">西南中心加盟负责人</h3>
+                    <div class="space-y-3 text-sm">
+                        <p class="flex items-center gap-3"><i class="fa-solid fa-user text-bcc-blue w-5"></i>负责人：于晓冬 先生</p>
+                        <p class="flex items-center gap-3"><i class="fa-solid fa-phone text-bcc-blue w-5"></i><a href="tel:13501166830" class="hover:text-bcc-navy">135-0116-6830</a></p>
+                        <p class="flex items-center gap-3"><i class="fa-brands fa-weixin text-bcc-blue w-5"></i>sooogooo</p>
+                    </div>
+                </div>
+                <div class="bg-gray-50 rounded-xl p-8 border border-gray-200 flex flex-col items-center justify-center">
+                    <h3 class="font-bold text-bcc-blue text-lg mb-4">微信二维码</h3>
+                    <picture style="display:contents"><source srcset="https://chain.bccsw.cn/qr/sooogooo.avif" type="image/avif"><source srcset="https://chain.bccsw.cn/qr/sooogooo.webp" type="image/webp"><img decoding="async" src="https://chain.bccsw.cn/qr/sooogooo.png" alt="微信二维码" class="w-40 h-40 object-contain rounded-lg shadow-sm" loading="lazy"></picture>
+                    <p class="text-gray-500 text-xs mt-3">扫码添加微信咨询</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    
+    <!-- 常见问题（与 FAQPage JSON-LD 同源，2026-12-26 起页面可见） -->
+    <section class="wxu-faq" aria-label="常见问题">
+        <h2>常见问题</h2>
+        <details><summary>如何查询联合丽格在特定城市的机构？</summary><div class="wxu-faq-a">在地图页面点击对应省份，即可查看该省份内所有城市的联合丽格机构列表。本地区数据截止到2026年12月22日，收录已签约和合同已在途：品牌加盟机构337家（含供应链）及56家直营机构；供应链合作伙伴不在地图单独标注门店。因统计口径与数据时效，机构数量及名单以向联合丽格加盟管理部实时查询为准。</div></details>
+        <details><summary>联合丽格覆盖多少个省份和城市？</summary><div class="wxu-faq-a">联合丽格旗下机构覆盖全国30个省份、158个城市，拥有390+机构（含56家直营及337家品牌加盟，品牌加盟含供应链）。</div></details>
+    </section>
+
+    <footer class="wxu-foot" id="contact">
+        <div class="wxu-foot-grid">
+            <div>
+                <h4>站内导航</h4>
+                <div class="wxu-flinks">
+                    <a href="/"><i class="fa-solid fa-house"></i>首页 · 品牌加盟</a>
+                    <a href="bcc-maps.html"><i class="fa-solid fa-map"></i>机构分布地图</a>
+                    <a href="brand-support.html"><i class="fa-solid fa-award"></i>品牌支持体系</a>
+                    <a href="join.html"><i class="fa-solid fa-file-signature"></i>我要加盟</a>
+                    <a href="franchise-scene.html"><i class="fa-solid fa-camera"></i>加盟现场</a>
+                    <a href="media.html"><i class="fa-solid fa-newspaper"></i>媒体报道（部分）</a>
+                    <a href="sitemap.html"><i class="fa-solid fa-sitemap"></i>网站地图</a>
+                    <a href="privacy.html"><i class="fa-solid fa-shield-halved"></i>隐私说明</a>
+                </div>
+                <div class="wxu-fsep"></div>
+                <div class="wxu-flinks">
+                    <a href="https://www.beaucare.org/index.html" target="_blank" rel="noopener"><i class="fa-solid fa-link"></i>联合丽格集团官网</a>
+                    <a href="https://www.bccsw.cn/" target="_blank" rel="noopener"><i class="fa-solid fa-link"></i>重庆联合丽格科技有限公司</a>
+                    <a href="https://intl.train.bccsw.cn/" target="_blank" rel="noopener"><i class="fa-solid fa-graduation-cap"></i>国际学术与医生培训动态</a>
+                    <a href="https://doctorip.chain.bccsw.cn/" target="_blank" rel="noopener"><i class="fa-solid fa-user-doctor"></i>医美医生 IP 建设与资产管理</a>
+                </div>
+            </div>
+            <div>
+                <h4>西南中心加盟负责人</h4>
+                <div class="wxu-card">
+                    <div class="wxu-crow"><div class="wxu-cico"><i class="fa-solid fa-user-tie"></i></div><div><p class="wxu-ck">负责人</p><p class="wxu-cv">于晓冬 先生</p></div></div>
+                    <div class="wxu-crow"><div class="wxu-cico"><i class="fa-solid fa-phone"></i></div><div><p class="wxu-ck">联系电话</p><p class="wxu-cv"><a href="tel:13501166830">135-0116-6830</a></p></div></div>
+                    <div class="wxu-crow"><div class="wxu-cico"><i class="fa-solid fa-envelope"></i></div><div><p class="wxu-ck">邮箱</p><p class="wxu-cv wxu-mail">yuxiaodong@beaucare.org</p></div></div>
+                </div>
+            </div>
+            <div class="wxu-qr">
+                <div class="wxu-qr-box">
+                    <div class="wxu-qr-it">
+                        <div class="wxu-qr-pic"><picture style="display:contents"><source srcset="https://chain.bccsw.cn/qr/sooogooo.avif" type="image/avif"><source srcset="https://chain.bccsw.cn/qr/sooogooo.webp" type="image/webp"><img decoding="async" src="https://chain.bccsw.cn/qr/sooogooo.png" alt="微信公众号二维码" width="489" height="489" loading="eager"></picture></div>
+                        <p class="wxu-qr-t">微信公众号</p>
+                        <p class="wxu-qr-s">@sooogooo</p>
+                    </div>
+                    <div class="wxu-qr-it">
+                        <div class="wxu-qr-pic"><picture style="display:contents"><source srcset="https://chain.bccsw.cn/qr/wechat-yuxiaodong-qr.webp" type="image/webp"><img decoding="async" src="https://chain.bccsw.cn/qr/wechat-yuxiaodong-qr.png" alt="于晓冬个人微信二维码" width="660" height="660" loading="eager"></picture></div>
+                        <p class="wxu-qr-t">个人微信</p>
+                        <p class="wxu-qr-s">于晓冬 · 添加好友</p>
+                    </div>
+                </div>
+                <p class="wxu-qr-note"><i class="fa-brands fa-weixin"></i> 扫码咨询加盟</p>
+                <div class="wxu-hq">集团总部热线：400-919-8866<br>总部邮箱：info@beaucare.org</div>
+            </div>
+        </div>
+        <div class="wxu-copy">© 2025-2026 重庆联合丽格科技有限公司 <span class="wxu-sep">|</span> <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">渝 ICP 备 2024023473 号</a></div>
+        <p class="wxu-stat">统计口径说明：截止到2026年12月22日已签约和合同已在途的机构——品牌加盟机构337家（含供应链）及56家直营机构；供应链合作伙伴不在地图单独标注门店。</p>
+<p class="wxu-risk"><i class="fa-solid fa-circle-exclamation"></i>风险提示：加盟有经营风险，实际结果受所在城市、医疗资质、医生团队和市场情况影响。本页不构成收益承诺，权利义务以书面合同和信息披露文件为准。</p>
+            </footer>
+
+    <!-- 分享弹窗 -->
+    <div id="share-overlay" class="overlay-fixed" onclick="closeShare()">
+        <div class="share-modal" onclick="event.stopPropagation()" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:90%;max-width:360px;background:white;border-radius:16px;padding:24px;text-align:center;">
+            <button onclick="closeShare()" class="absolute top-4 right-4 text-gray-400 hover:text-gray-600 text-xl">&times;</button>
+            <div class="text-center">
+                <div class="w-16 h-16 bg-green-100 text-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fa-brands fa-weixin text-3xl"></i>
+                </div>
+                <h3 class="text-bcc-blue font-bold text-xl mb-2">分享至微信</h3>
+                <img decoding="async" id="share-qr" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="QR Code" class="w-40 h-40 border-2 border-bcc-gold rounded-lg p-1 mx-auto mb-4">
+                <button onclick="copyLink()" class="w-full bg-bcc-blue text-white py-3 rounded-xl font-bold hover:bg-bcc-navy transition">复制链接</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 机构数据
+        const directOrgs = [
+            { name: "北京卓彦丽格医疗美容诊所有限公司", city: "北京", type: "direct", category: "诊所" },
+            { name: "北京米扬丽格医疗美容门诊部有限责任公司", city: "北京", type: "direct", category: "门诊部" },
+            { name: "北京张菡丽格医疗美容诊所有限公司", city: "北京", type: "direct", category: "诊所" },
+            { name: "北京小忠丽格医疗美容门诊部有限公司", city: "北京", type: "direct", category: "门诊部" },
+            { name: "大连爱德丽格医疗美容门诊部有限公司", city: "大连", type: "direct", category: "门诊部" },
+            { name: "北京首玺丽格医疗美容诊所有限公司", city: "北京", type: "direct", category: "诊所" },
+            { name: "北京爱悦丽格医疗美容诊所有限公司", city: "北京", type: "direct", category: "诊所" },
+            { name: "北京常好丽格医疗美容诊所有限公司", city: "北京", type: "direct", category: "诊所" },
+            { name: "深圳丽港丽格医疗美容门诊部", city: "深圳", type: "direct", category: "门诊部" },
+            { name: "深圳星荟丽格医疗美容诊所", city: "深圳", type: "direct", category: "诊所" },
+            { name: "深圳联合丽格医疗美容门诊部", city: "深圳", type: "direct", category: "门诊部" },
+            { name: "北京泰美丽格医疗美容诊所有限公司", city: "北京", type: "direct", category: "诊所" },
+            { name: "重庆曹阳丽格医疗美容门诊部有限公司", city: "重庆", type: "direct", category: "门诊部" },
+            { name: "北京伊芙丽格医疗美容诊所有限公司", city: "北京", type: "direct", category: "诊所" },
+            { name: "北京菁品联合丽格口腔诊所有限公司", city: "北京", type: "direct", category: "诊所" },
+            { name: "深圳香蜜丽格医疗美容诊所", city: "深圳", type: "direct", category: "诊所" },
+            { name: "深圳小珂丽格医疗美容诊所", city: "深圳", type: "direct", category: "诊所" },
+            { name: "北京联合丽格第一医疗美容医院有限公司", city: "北京", type: "direct", category: "医院" },
+            { name: "北京丰联丽格医疗美容门诊部有限公司", city: "北京", type: "direct", category: "门诊部" },
+            { name: "杭州星光丽格医疗科技有限公司", city: "杭州", type: "direct", category: "门诊部" },
+            { name: "重庆郑荃丽格周周医疗美容有限公司", city: "重庆", type: "direct", category: "诊所" },
+            { name: "北京丰联嘉悦丽格眼科诊所有限公司", city: "北京", type: "direct", category: "诊所" },
+            { name: "北京小忠丽格京顺医疗美容诊所有限公司", city: "北京", type: "direct", category: "诊所" },
+            { name: "北京小忠嘉妍丽格医疗美容诊所有限公司", city: "北京", type: "direct", category: "诊所" },
+            { name: "深圳欢乐丽格医疗美容诊所", city: "深圳", type: "direct", category: "诊所" },
+            { name: "惠州市惠阳区丽港丽格医疗有限公司", city: "惠州", type: "direct", category: "诊所" },
+            { name: "北京联合丽格医疗美容门诊部有限公司", city: "北京", type: "direct", category: "门诊部" },
+            { name: "武汉小忠丽格医疗美容门诊部有限公司", city: "武汉", type: "direct", category: "门诊部" },
+            { name: "北京泰美杰丽格医疗美容诊所有限公司", city: "北京", type: "direct", category: "诊所" },
+            { name: "重庆小珂丽格医疗美容有限公司", city: "重庆", type: "direct", category: "诊所" },
+            { name: "上海联合丽格医疗美容门诊部有限公司", city: "上海", type: "direct", category: "门诊部" },
+            { name: "深圳卓越丽格医疗美容诊所", city: "深圳", type: "direct", category: "诊所" },
+            { name: "深圳小珂丽格福恬医疗美容诊所", city: "深圳", type: "direct", category: "诊所" },
+            { name: "广州丽港丽格医疗美容门诊部有限公司", city: "广州", type: "direct", category: "门诊部" },
+            { name: "广州小忠丽格医疗美容诊所有限公司", city: "广州", type: "direct", category: "诊所" },
+            { name: "成都高新小珂丽格医疗美容诊所有限公司", city: "成都", type: "direct", category: "诊所" },
+            { name: "北京冰新丽格医疗美容门诊部有限公司", city: "北京", type: "direct", category: "门诊部" },
+            { name: "都匀郑荃丽格医疗美容有限公司", city: "都匀", type: "direct", category: "诊所" },
+            { name: "武汉小忠丽格协同医疗美容门诊有限公司", city: "武汉", type: "direct", category: "门诊部" },
+            { name: "广州小珂丽格医疗美容诊所有限公司", city: "广州", type: "direct", category: "诊所" },
+            { name: "长沙郑荃丽格医疗美容诊所有限公司", city: "长沙", type: "direct", category: "诊所" },
+            { name: "深圳联合丽格蓝楹湾医疗美容诊所", city: "深圳", type: "direct", category: "诊所" },
+            { name: "深圳联合丽格文心医疗美容诊所", city: "深圳", type: "direct", category: "诊所" },
+            { name: "深圳宝安小珂丽格医疗美容诊所", city: "深圳", type: "direct", category: "诊所" },
+            { name: "重庆郑荃丽格黄金医疗美容有限公司", city: "重庆", type: "direct", category: "诊所" },
+            { name: "深圳南山香蜜丽格医疗美容诊所", city: "深圳", type: "direct", category: "诊所" },
+            { name: "上海卓栎丽格皮肤科门诊部有限公司", city: "上海", type: "direct", category: "门诊部" },
+            { name: "广州鲁春丽格医疗美容诊所有限公司", city: "广州", type: "direct", category: "诊所" },
+            { name: "上海爱尚丽格医疗美容门诊部有限责任公司", city: "上海", type: "direct", category: "门诊部" },
+            { name: "上海首尔丽格医疗美容医院有限公司", city: "上海", type: "direct", category: "医院" },
+            { name: "重庆联合丽格第五医疗美容医院有限公司", city: "重庆", type: "direct", category: "医院" },
+            { name: "天津联合丽格第三医疗美容医院有限公司", city: "天津", type: "direct", category: "医院" },
+            { name: "沈阳元美医疗美容有限公司", city: "沈阳", type: "direct", category: "诊所" },
+            { name: "北京联合丽格第二医疗美容医院有限公司", city: "北京", type: "direct", category: "医院" },
+            { name: "杭州联合丽格第六医疗美容医院有限公司", city: "杭州", type: "direct", category: "医院" },
+            { name: "成都成华小珂丽格医疗美容诊所有限公司", city: "成都", type: "direct", category: "诊所" }
+        ];
+
+                        const franchiseOrgs = [
+            { name: "恩施天后丽格整形外科医院有限公司", city: "恩施", type: "franchise", category: "医院" },
+            { name: "温州鹿城小鹿丽格医疗美容诊所有限公司", city: "温州", type: "franchise", category: "诊所" },
+            { name: "郑州小颜丽格医疗美容有限公司", city: "郑州", type: "franchise", category: "诊所" },
+            { name: "合肥台美丽格医疗美容门诊部有限公司", city: "合肥", type: "franchise", category: "门诊部" },
+            { name: "博尔丽格医疗美容（内蒙古）有限责任公司", city: "呼和浩特", type: "franchise", category: "诊所" },
+            { name: "武汉十年丽格医疗美容诊所有限公司", city: "武汉", type: "franchise", category: "诊所" },
+            { name: "武汉涵美丽格医疗美容门诊有限责任公司", city: "武汉", type: "franchise", category: "门诊部" },
+            { name: "长沙珀斐丽格医疗美容有限公司", city: "长沙", type: "franchise", category: "门诊部" },
+            { name: "南京美婳丽格医疗美容诊所有限公司", city: "南京", type: "franchise", category: "诊所" },
+            { name: "淮安唯尔美丽格医疗美容有限公司", city: "淮安", type: "franchise", category: "门诊部" },
+            { name: "西安青春丽格医疗美容有限公司", city: "西安", type: "franchise", category: "诊所" },
+            { name: "萍乡市星悦丽格医疗美容有限公司", city: "萍乡", type: "franchise", category: "诊所" },
+            { name: "长沙星城丽格医疗美容有限公司", city: "长沙", type: "franchise", category: "诊所" },
+            { name: "厦门小忠婧妍丽格医疗美容有限公司", city: "厦门", type: "franchise", category: "诊所" },
+            { name: "北京唯颜丽格医疗美容诊所有限公司", city: "北京", type: "franchise", category: "诊所" },
+            { name: "呼和浩特张高贵青城丽格医疗美容有限责任公司", city: "呼和浩特", type: "franchise", category: "门诊部" },
+            { name: "深圳罗文丽格医疗美容诊所", city: "深圳", type: "franchise", category: "诊所" },
+            { name: "深圳欣安丽格医疗美容诊所", city: "深圳", type: "franchise", category: "诊所" },
+            { name: "郑州圣熙丽格美容服务有限公司", city: "郑州", type: "franchise", category: "门诊部" },
+            { name: "慈溪丽尔丽格医疗美容诊所有限公司", city: "慈溪", type: "franchise", category: "诊所" },
+            { name: "太原善美丽格医疗美容有限责任公司", city: "太原", type: "franchise", category: "门诊部" },
+            { name: "乌鲁木齐世美丽格医疗器械有限公司天山区世美丽格诊所", city: "乌鲁木齐", type: "franchise", category: "诊所" },
+            { name: "长治市星范丽格医疗美容有限公司", city: "长治", type: "franchise", category: "诊所" },
+            { name: "上海爱丽姿医疗美容医院有限公司", city: "上海", type: "franchise", category: "医院" },
+            { name: "东莞市丽美丽格医疗美容门诊部有限公司", city: "东莞", type: "franchise", category: "门诊部" },
+            { name: "青岛星美国际医疗健康产业有限公司市南柏丽医疗美容门诊部", city: "青岛", type: "franchise", category: "门诊部" },
+            { name: "郑州朝蕾丽格医疗美容有限公司", city: "郑州", type: "franchise", category: "门诊部" },
+            { name: "郑州小鲸丽格美容有限公司", city: "郑州", type: "franchise", category: "诊所" },
+            { name: "深圳即美丽格医疗美容诊所", city: "深圳", type: "franchise", category: "诊所" },
+            { name: "高阳美康丽格医疗美容诊所（个体工商户）", city: "高阳", type: "franchise", category: "诊所" },
+            { name: "内蒙古华医小庆丽格医疗美容有限公司", city: "呼和浩特", type: "franchise", category: "门诊部" },
+            { name: "石家庄天悦丽格医疗美容门诊部", city: "石家庄", type: "franchise", category: "门诊部" },
+            { name: "湖北虹美丽格医疗服务有限公司", city: "孝感", type: "franchise", category: "诊所" },
+            { name: "盘锦市兴隆台区左右丽格医疗美容诊所（个体工商户）", city: "盘锦", type: "franchise", category: "诊所" },
+            { name: "河南纽斯恩美容服务有限公司", city: "郑州", type: "franchise", category: "诊所" },
+            { name: "三门峡美星嘉美医疗美容有限公司", city: "三门峡", type: "franchise", category: "诊所" },
+            { name: "福州莳肌医疗美容诊所有限公司", city: "福州", type: "franchise", category: "诊所" },
+            { name: "芜湖柠育丽格医疗美容有限公司", city: "芜湖", type: "franchise", category: "诊所" },
+            { name: "河南精蝶丽格医疗美容有限公司", city: "郑州", type: "franchise", category: "诊所" },
+            { name: "河南锐丽凯医疗美容有限公司", city: "郑州", type: "franchise", category: "诊所" },
+            { name: "河南元哲丽格医疗美容有限公司", city: "郑州", type: "franchise", category: "门诊部" },
+            { name: "城关区姜一生丽格医疗美容诊所", city: "兰州", type: "franchise", category: "诊所" },
+            { name: "郴州市美科医疗美容有限公司", city: "郴州", type: "franchise", category: "诊所" },
+            { name: "海南瑷美俪丽格医疗美容有限公司", city: "海口", type: "franchise", category: "诊所" },
+            { name: "衢州柯城卓艺丽格医疗美容诊所有限公司", city: "衢州", type: "franchise", category: "诊所" },
+            { name: "周口市臻美丽格医疗管理有限公司", city: "周口", type: "franchise", category: "诊所" },
+            { name: "漯河市丽象美医医疗美容有限公司", city: "漯河", type: "franchise", category: "诊所" },
+            { name: "灵宝熙美丽格医疗美容有限公司", city: "灵宝", type: "franchise", category: "诊所" },
+            { name: "商丘瑞颜丽格医疗美容有限公司", city: "商丘", type: "franchise", category: "诊所" },
+            { name: "廊坊市星范医疗美容有限公司", city: "廊坊", type: "franchise", category: "门诊部" },
+            { name: "南宁丽美医疗美容门诊部有限公司", city: "南宁", type: "franchise", category: "门诊部" },
+            { name: "乐山天使丽格医疗美容门诊部有限公司", city: "乐山", type: "franchise", category: "门诊部" },
+            { name: "汝州市溱美医疗美容有限公司", city: "汝州", type: "franchise", category: "诊所" },
+            { name: "湖州林华丽格医疗美容诊所有限公司", city: "湖州", type: "franchise", category: "诊所" },
+            { name: "沈阳和平鑫元辰医疗美容门诊部有限公司", city: "沈阳", type: "franchise", category: "门诊部" },
+            { name: "河南河大医疗整形有限公司（永城市焕颜丽格医疗美容有限公司）", city: "永城", type: "franchise", category: "诊所" },
+            { name: "荆州市魔龄丽格医疗美容有限公司", city: "荆州", type: "franchise", category: "诊所" },
+            { name: "昆山至善可人医疗美容诊所有限公司", city: "昆山", type: "franchise", category: "诊所" },
+            { name: "神木市艾美丽格医疗美容诊所（个体工商户）", city: "神木", type: "franchise", category: "诊所" },
+            { name: "西安佳钰医疗美容诊所有限公司", city: "西安", type: "franchise", category: "诊所" },
+            { name: "河南美葩医疗服务有限公司", city: "郑州", type: "franchise", category: "诊所" },
+            { name: "保山福惠丽格健康咨询有限公司", city: "保山", type: "franchise", category: "诊所" },
+            { name: "郸城县中医院", city: "郸城", type: "franchise", category: "医院" },
+            { name: "武汉珍妮丽格医疗美容有限公司", city: "武汉", type: "franchise", category: "门诊部" },
+            { name: "仙桃市美兮丽格医疗美容有限公司", city: "仙桃", type: "franchise", category: "诊所" },
+            { name: "丝可蕊敏医疗美容诊所（广州）有限公司", city: "广州", type: "franchise", category: "诊所" },
+            { name: "邢台臻悦医疗美容有限公司", city: "邢台", type: "franchise", category: "诊所" },
+            { name: "巢湖市康攸美美容有限公司", city: "巢湖", type: "franchise", category: "诊所" },
+            { name: "南阳市轻颜致美医疗美容有限公司", city: "南阳", type: "franchise", category: "诊所" },
+            { name: "许昌博爱医院", city: "许昌", type: "franchise", category: "医院" },
+            { name: "清镇荷雨霏医疗美容有限公司", city: "清镇", type: "franchise", category: "诊所" },
+            { name: "荆州名涵丽格健康科技有限公司", city: "荆州", type: "franchise", category: "门诊部" },
+            { name: "淮安肌光水光猫医疗管理有限公司", city: "淮安", type: "franchise", category: "诊所" },
+            { name: "梅朵（北京）医疗美容诊所有限公司", city: "北京", type: "franchise", category: "诊所" },
+            { name: "宁波海曙颜熙悦容医疗美容诊所有限公司", city: "宁波", type: "franchise", category: "诊所" },
+            { name: "西双版纳纳美纳颜医疗美容有限公司", city: "西双版纳", type: "franchise", category: "门诊部" },
+            { name: "焦作市山阳区陶子医疗美容门诊部", city: "焦作", type: "franchise", category: "门诊部" },
+            { name: "钟祥市十星丽格医疗美容有限公司", city: "钟祥", type: "franchise", category: "诊所" },
+            { name: "襄阳思蓝丽格医疗美容门诊有限公司", city: "襄阳", type: "franchise", category: "门诊部" },
+            { name: "唐山星范丽格医疗美容诊所有限公司", city: "唐山", type: "franchise", category: "门诊部" },
+            { name: "新疆瑞红丽格医疗美容有限公司", city: "乌鲁木齐", type: "franchise", category: "诊所" },
+            { name: "重庆佳美丽格医疗美容诊所管理有限公司", city: "重庆", type: "franchise", category: "诊所" },
+            { name: "宁波鄞州芊蕊医疗美容门诊部有限公司", city: "宁波", type: "franchise", category: "门诊部" },
+            { name: "张家界市永定区达妍丽格医疗美容有限公司", city: "张家界", type: "franchise", category: "诊所" },
+            { name: "山西天姿美容服务有限公司", city: "太原", type: "franchise", category: "诊所" },
+            { name: "武汉铂雅丽格医疗美容门诊有限公司", city: "武汉", type: "franchise", category: "诊所" },
+            { name: "开封爱丽莎医疗整形", city: "开封", type: "franchise", category: "诊所" },
+            { name: "苏州工业园区希优医疗美容诊所有限公司", city: "苏州", type: "franchise", category: "诊所" },
+            { name: "杭州星秘医疗美容门诊部有限公司", city: "杭州", type: "franchise", category: "门诊部" },
+            { name: "台州路桥丽雅丽格医疗美容有限公司", city: "台州", type: "franchise", category: "诊所" },
+            { name: "榆林美丽方之星医疗美容医院有限公司", city: "榆林", type: "franchise", category: "医院" },
+            { name: "太原美兮丽格医疗美容诊所有限公司", city: "太原", type: "franchise", category: "诊所" },
+            { name: "郑州妍玺丽格医疗科技有限公司", city: "郑州", type: "franchise", category: "诊所" },
+            { name: "宜宾天使模漾医疗美容门诊部有限公司", city: "宜宾", type: "franchise", category: "门诊部" },
+            { name: "北京子彦丽格医疗美容诊所有限公司", city: "北京", type: "franchise", category: "诊所" },
+            { name: "宁波江北梵容医疗美容诊所", city: "宁波", type: "franchise", category: "诊所" },
+            { name: "东莞倍光丽格医疗美容有限公司", city: "东莞", type: "franchise", category: "诊所" },
+            { name: "海丽丽格医疗美容诊所（邯郸市）有限公司", city: "邯郸", type: "franchise", category: "诊所" },
+            { name: "沈阳美梵希丽格医疗美容有限公司铁西兴工医疗美容诊所", city: "沈阳", type: "franchise", category: "诊所" },
+            { name: "葫芦岛颜图丽格医疗美容门诊部有限公司", city: "葫芦岛", type: "franchise", category: "门诊部" },
+            { name: "武汉市妤琦丽格医疗美容诊所有限公司", city: "武汉", type: "franchise", category: "诊所" },
+            { name: "黄陂区雅美汇医疗美容门诊部（更名武汉雅美丽格医疗美容诊所有限公司）", city: "武汉", type: "franchise", category: "门诊部" },
+            { name: "北京同林堂生物技术开发中心简知丽格医疗美容诊所", city: "北京", type: "franchise", category: "诊所" },
+            { name: "东莞市虎门雅乔丽格医疗美容诊所有限公司", city: "东莞", type: "franchise", category: "诊所" },
+            { name: "淄博爱颜医疗服务有限公司", city: "淄博", type: "franchise", category: "门诊部" },
+            { name: "济宁名美丽格美容整形医院有限公司", city: "济宁", type: "franchise", category: "医院" },
+            { name: "襄阳市雅美丽格医疗美容有限公司", city: "襄阳", type: "franchise", category: "诊所" },
+            { name: "三河市安和医疗美容诊所有限公司", city: "三河", type: "franchise", category: "诊所" },
+            { name: "石家庄睿恒阳医疗服务有限公司正定华安西路医疗美容诊所", city: "石家庄", type: "franchise", category: "诊所" },
+            { name: "长春盛轻颜医疗美容有限公司净月盛轻颜丽格医疗美容诊所", city: "长春", type: "franchise", category: "诊所" },
+            { name: "天门白年医疗美容门诊有限公司", city: "天门", type: "franchise", category: "门诊部" },
+            { name: "泸州江阳区西韩医疗美容诊所有限公司", city: "泸州", type: "franchise", category: "诊所" },
+            { name: "青岛元美丽格医疗管理咨询有限公司市南元美丽格医疗美容门诊部", city: "青岛", type: "franchise", category: "门诊部" },
+            { name: "南昌必德肤医疗美容有限公司青山湖医疗美容诊所", city: "南昌", type: "franchise", category: "诊所" },
+            { name: "北京爱琴海医疗科技有限公司朗丽嘉美容诊所", city: "北京", type: "franchise", category: "诊所" },
+            { name: "天津修赋丽格医疗美容门诊有限公司", city: "天津", type: "franchise", category: "门诊部" },
+            { name: "黑龙江亿美医疗美容管理有限公司", city: "哈尔滨", type: "franchise", category: "诊所" },
+            { name: "枣庄津汇丽格医疗科技有限公司", city: "枣庄", type: "franchise", category: "门诊部" },
+            { name: "信阳紫晗丽格医疗美容诊所", city: "信阳", type: "franchise", category: "诊所" },
+            { name: "无锡即美丽格医疗美容诊所有限公司", city: "无锡", type: "franchise", category: "诊所" },
+            { name: "烟台黄渤海新区臻研丽格医疗美容诊所有限责任公司", city: "烟台", type: "franchise", category: "诊所" },
+            { name: "公安县魔龄驻颜医疗美容有限公司", city: "公安", type: "franchise", category: "诊所" },
+            { name: "南昌素妍悦熙丽格医疗美容有限公司", city: "南昌", type: "franchise", category: "诊所" },
+            { name: "广西白玉丽格医疗美容有限责任公司", city: "南宁", type: "franchise", category: "诊所" },
+            { name: "德州凯琳华颜美医疗美容有限公司", city: "德州", type: "franchise", category: "门诊部" },
+            { name: "遵义市红花岗区章超丽格医疗美容有限公司", city: "遵义", type: "franchise", category: "诊所" },
+            { name: "成都武侯伊姿依美医疗美容诊所有限公司", city: "成都", type: "franchise", category: "诊所" },
+            { name: "东阳米瑞珂医疗美容诊所有限公司", city: "东阳", type: "franchise", category: "诊所" },
+            { name: "重庆郑荃丽格青春医疗美容门诊部有限公司", city: "重庆", type: "franchise", category: "门诊部" },
+            { name: "西宁柏美优嘉青橙医疗美容诊所", city: "西宁", type: "franchise", category: "诊所" },
+            { name: "临汾市尧都区雅美丽格医疗美容门诊部（个人独资）", city: "临汾", type: "franchise", category: "门诊部" },
+            { name: "常德伊丽莎白整形美容医院有限公司", city: "常德", type: "franchise", category: "医院" },
+            { name: "清河县臻美医疗美容诊所", city: "清河", type: "franchise", category: "诊所" },
+            { name: "成都高新陈波丽格医疗美容诊所有限公司", city: "成都", type: "franchise", category: "诊所" },
+            { name: "潢川县文溪丽格美容服务有限公司", city: "信阳", type: "franchise", category: "诊所" },
+            { name: "烟台莱山区采采医疗美容诊所有限公司", city: "烟台", type: "franchise", category: "诊所" },
+            { name: "北京佳京丽格医疗美容门诊部有限公司", city: "北京", type: "franchise", category: "门诊部" },
+            { name: "星雅丽格（惠州）医疗美容有限公司", city: "惠州", type: "franchise", category: "诊所" },
+            { name: "蒙城美客丽格医疗美容有限公司", city: "蒙城", type: "franchise", category: "诊所" },
+            { name: "昆明医瑞诗医疗美容诊所有限公司官渡周建波医疗美容诊所", city: "昆明", type: "franchise", category: "诊所" },
+            { name: "汉中佳佰丽医疗美容有限公司", city: "汉中", type: "franchise", category: "诊所" },
+            { name: "嘉兴星禾丽格医疗美容诊所有限公司", city: "嘉兴", type: "franchise", category: "诊所" },
+            { name: "库尔勒市天姿丽格医疗美容门诊部有限公司", city: "库尔勒", type: "franchise", category: "门诊部" },
+            { name: "青岛艾戴克医学美容管理有限公司艾戴克医疗美容诊所", city: "青岛", type: "franchise", category: "诊所" },
+            { name: "吉林市星范丽格医疗美容有限公司", city: "吉林", type: "franchise", category: "门诊部" },
+            { name: "杭州俏颜医疗美容诊所有限公司", city: "杭州", type: "franchise", category: "诊所" },
+            { name: "临沂兰山小娅倾城医疗美容门诊部有限公司", city: "临沂", type: "franchise", category: "门诊部" },
+            { name: "珠海花仙姿医疗美容服务有限公司", city: "珠海", type: "franchise", category: "门诊部" },
+            { name: "营口娇颜医疗美容诊所有限公司", city: "营口", type: "franchise", category: "诊所" },
+            { name: "成都天府新区初理丽格医疗美容诊所有限公司", city: "成都", type: "franchise", category: "诊所" },
+            { name: "宿迁奕星医疗美容有限公司", city: "宿迁", type: "franchise", category: "诊所" },
+            { name: "长春揽琇医疗美容有限公司净月揽琇丽格医疗美容诊所", city: "长春", type: "franchise", category: "诊所" },
+            { name: "郑州丽人医疗美容服务有限公司", city: "郑州", type: "franchise", category: "门诊部" },
+            { name: "北京品塑丽格医疗美容诊所有限公司", city: "北京", type: "franchise", category: "诊所" },
+            { name: "哈尔滨蓝依丽格医疗美容诊所有限公司", city: "哈尔滨", type: "franchise", category: "诊所" },
+            { name: "内蒙古夏天时光医疗美容有限公司", city: "呼和浩特", type: "franchise", category: "诊所" },
+            { name: "昌吉市海棠丽格医疗美容诊所（个体工商户）", city: "昌吉", type: "franchise", category: "诊所" },
+            { name: "北京香榭丽格医疗美容诊所有限公司", city: "北京", type: "franchise", category: "诊所" },
+            { name: "中山市臻悦丽格医疗美容有限公司", city: "中山", type: "franchise", category: "诊所" },
+            { name: "献县现月丽格诊所有限公司", city: "沧州", type: "franchise", category: "诊所" },
+            { name: "宸宇丽格医疗美容诊所（天津）有限公司", city: "天津", type: "franchise", category: "诊所" },
+            { name: "平顶山纳妍丽格医学技术有限公司", city: "平顶山", type: "franchise", category: "诊所" },
+            { name: "成都时研丽格医疗美容诊所", city: "成都", type: "franchise", category: "诊所" },
+            { name: "东莞塘厦贝芙丽格医疗美容诊所有限公司", city: "东莞", type: "franchise", category: "诊所" },
+            { name: "医莱美丽格（天津）医疗美容门诊有限责任公司", city: "天津", type: "franchise", category: "门诊部" },
+            { name: "河南星媛丽格医学美容门诊有限公司", city: "郑州", type: "franchise", category: "门诊部" },
+            { name: "成都高新锦慕星颜医疗美容诊所有限公司", city: "成都", type: "franchise", category: "诊所" },
+            { name: "哈尔滨海纳丽格医疗美容诊所有限公司", city: "哈尔滨", type: "franchise", category: "诊所" },
+            { name: "岳阳市岳阳楼区芯美丽格医疗美容有限公司", city: "岳阳", type: "franchise", category: "诊所" },
+            { name: "武穴逆时光医疗美容诊所", city: "武穴", type: "franchise", category: "诊所" },
+            { name: "聚美丽格（河北）医疗美容诊所有限公司", city: "石家庄", type: "franchise", category: "诊所" },
+            { name: "杭州萧山瑞颜医疗美容门诊部有限公司", city: "杭州", type: "franchise", category: "门诊部" },
+            { name: "义乌丽格医疗管理有限公司复兴嘉园医疗美容诊所", city: "义乌", type: "franchise", category: "诊所" },
+            { name: "任丘逻丽医疗美容诊所", city: "任丘", type: "franchise", category: "诊所" },
+            { name: "运城市盐湖区星悦丽格郑芳医疗美容诊所有限公司", city: "运城", type: "franchise", category: "诊所" },
+            { name: "大连康侨丽格医疗美容诊所有限公司", city: "大连", type: "franchise", category: "诊所" },
+            { name: "芜湖咛萌双美医疗美容有限公司", city: "芜湖", type: "franchise", category: "诊所" },
+            { name: "深圳艾可红山医疗美容诊所", city: "深圳", type: "franchise", category: "诊所" },
+            { name: "鄂尔多斯市明靓医疗美容诊所有限公司", city: "鄂尔多斯", type: "franchise", category: "诊所" },
+            { name: "内蒙古沐彦丽格医疗美容诊所有限公司", city: "呼和浩特", type: "franchise", category: "诊所" },
+            { name: "庆阳润百灵医疗美容诊所", city: "庆阳", type: "franchise", category: "诊所" },
+            { name: "廊坊艾美整形医疗美容有限公司", city: "廊坊", type: "franchise", category: "门诊部" },
+            { name: "武汉臻吉医疗美容诊所有限公司", city: "武汉", type: "franchise", category: "诊所" },
+            { name: "北京敏茹丽格医疗美容门诊部有限公司", city: "北京", type: "franchise", category: "门诊部" },
+            { name: "牡丹江今美丽格医疗美容诊所有限公司", city: "牡丹江", type: "franchise", category: "诊所" },
+            { name: "四川御嘉美医疗美容诊所有限公司", city: "成都", type: "franchise", category: "诊所" },
+            { name: "龙口市锦秀成美医疗美容门诊部", city: "龙口", type: "franchise", category: "门诊部" },
+            { name: "衡阳时光丽格医疗美容有限公司", city: "衡阳", type: "franchise", category: "门诊部" },
+            { name: "黄石悦目时光医疗美容有限公司", city: "黄石", type: "franchise", category: "门诊部" },
+            { name: "锦州安妍医疗美容门诊有限公司", city: "锦州", type: "franchise", category: "门诊部" },
+            { name: "西安颜途有你医疗美容诊所有限公司雅塔区医疗美容诊所", city: "西安", type: "franchise", category: "诊所" },
+            { name: "常德丽星整形医疗美容诊所（普通合伙）", city: "常德", type: "franchise", category: "门诊部" },
+            { name: "邵阳菁柠丽尔医疗美容有限公司", city: "邵阳", type: "franchise", category: "门诊部" },
+            { name: "重庆米洛诊所管理连锁有限责任公司江北医疗美容诊所", city: "重庆", type: "franchise", category: "诊所" },
+            { name: "成都锦江小鸥丽格医疗美容诊所有限公司", city: "成都", type: "franchise", category: "诊所" },
+            { name: "重庆米洛一禾医疗美容诊所有限公司", city: "重庆", type: "franchise", category: "诊所" },
+            { name: "临沂铂颜医疗美容有限公司临沂兰山医疗美容诊所", city: "临沂", type: "franchise", category: "诊所" },
+            { name: "阳泉韩亚医疗美容服务有限公司", city: "阳泉", type: "franchise", category: "诊所" },
+            { name: "四川因禾丽格医疗美容诊所有限责任公司", city: "成都", type: "franchise", category: "诊所" },
+            { name: "青岛芊贝医疗美容有限公司芊贝医疗美容诊所", city: "青岛", type: "franchise", category: "诊所" },
+            { name: "内蒙古圣颜医疗美容有限公司", city: "通辽", type: "franchise", category: "门诊部" },
+            { name: "宁波江北颜熙丽格医疗美容诊所有限公司", city: "宁波", type: "franchise", category: "诊所" },
+            { name: "信阳东方艺美容医院", city: "信阳", type: "franchise", category: "医院" },
+            { name: "汝州珂妍医疗美容门诊部", city: "汝州", type: "franchise", category: "门诊部" },
+            { name: "北京对镜丽格医疗美容诊所有限公司", city: "北京", type: "franchise", category: "诊所" },
+            { name: "三亚栀适医疗美容诊所有限公司", city: "三亚", type: "franchise", category: "诊所" },
+            { name: "太原福禄禄医疗美容有限公司", city: "太原", type: "franchise", category: "诊所" },
+            { name: "潮州市博兰雅医疗美容新技术有限公司", city: "潮州", type: "franchise", category: "诊所" },
+            { name: "荆州丽恩丽格医疗美容有限公司", city: "荆州", type: "franchise", category: "诊所" },
+            { name: "台安吴波医疗美容诊所", city: "台安", type: "franchise", category: "诊所" },
+            { name: "长沙艺丞素妍悦熙医疗美容有限公司", city: "长沙", type: "franchise", category: "诊所" },
+            { name: "成都武侯美瑞医疗美容诊所有限公司", city: "成都", type: "franchise", category: "诊所" },
+            { name: "湖北省荆门市赛恩丽格美容有限公司", city: "荆门", type: "franchise", category: "诊所" },
+            { name: "铁岭依宸医疗美容咨询服务有限公司", city: "铁岭", type: "franchise", category: "诊所" },
+            { name: "遂宁双华整形美容有限公司", city: "遂宁", type: "franchise", category: "门诊部" },
+            { name: "山东樱蔓美肌美容科技有限公司诸城市樱蔓丽格医疗美容诊所", city: "潍坊", type: "franchise", category: "诊所" },
+            { name: "北海市澳嘉医疗美容有限公司", city: "北海", type: "franchise", category: "诊所" },
+            { name: "济南悦荟丽妍医疗美容有限公司", city: "济南", type: "franchise", category: "诊所" },
+            { name: "郑州心相美医疗管理有限公司", city: "郑州", type: "franchise", category: "诊所" },
+            { name: "项城市熙颜丽格美容服务有限公司", city: "项城", type: "franchise", category: "诊所" },
+            { name: "北京欢憙丽格医疗美容诊所有限公司", city: "北京", type: "franchise", category: "诊所" },
+            { name: "临海玥禾医疗美容诊所有限公司", city: "临海", type: "franchise", category: "诊所" },
+            { name: "广西珀琳悦美医院有限公司", city: "南宁", type: "franchise", category: "门诊部" },
+            { name: "利川市天之后医疗美容有限责任公司", city: "利川", type: "franchise", category: "诊所" },
+            { name: "铁东区白涛医疗美容诊所", city: "鞍山", type: "franchise", category: "诊所" },
+            { name: "荆州熙蒙医疗美容有限公司", city: "荆州", type: "franchise", category: "诊所" },
+            { name: "白山市浑江区以太丽格医疗美容诊所", city: "白山", type: "franchise", category: "诊所" },
+            { name: "西安雁塔安美星医疗美容诊所有限公司", city: "西安", type: "franchise", category: "诊所" },
+            { name: "吉林花漾丽格医疗美容有限责任公司", city: "长春", type: "franchise", category: "诊所" },
+            { name: "郓城科然医疗美容有限公司", city: "菏泽", type: "franchise", category: "诊所" },
+            { name: "河源市臻俪医疗美容诊所有限公司", city: "河源", type: "franchise", category: "诊所" },
+            { name: "舟山艾美医学美容有限公司", city: "舟山", type: "franchise", category: "诊所" },
+            { name: "贵州颜选丽格医疗美容有限公司", city: "贵阳", type: "franchise", category: "诊所" },
+            { name: "红塔区曹汝智医疗美容诊所", city: "玉溪", type: "franchise", category: "诊所" },
+            { name: "智研丽格（天津）医疗美容诊所有限公司", city: "天津", type: "franchise", category: "诊所" },
+            { name: "昆明汝智医疗美容门诊部有限公司", city: "昆明", type: "franchise", category: "门诊部" },
+            { name: "丽水家家医疗美容诊所有限公司", city: "丽水", type: "franchise", category: "诊所" },
+            { name: "深圳伊美丽格综合门诊部", city: "深圳", type: "franchise", category: "门诊部" },
+            { name: "达州市熙之医学美容诊所有限责任公司", city: "达州", type: "franchise", category: "诊所" },
+            { name: "四川紫蝴蝶医疗美容诊所有限公司", city: "成都", type: "franchise", category: "诊所" },
+            { name: "呼和浩特市新城区臻悦荟医疗美容诊所有限公司", city: "呼和浩特", type: "franchise", category: "诊所" },
+            { name: "厦门湖里艾若初医疗美容诊所有限公司", city: "厦门", type: "franchise", category: "诊所" },
+            { name: "天津市滨海新区兰恩医疗美容门诊有限责任公司", city: "天津", type: "franchise", category: "门诊部" },
+            { name: "邓州轻颜医疗美容诊所", city: "邓州", type: "franchise", category: "诊所" },
+            { name: "通辽市科尔沁区云宸丽格医疗美容诊所（个体工商户）", city: "通辽", type: "franchise", category: "诊所" },
+            { name: "宜昌市颜图医疗美容诊所有限公司", city: "宜昌", type: "franchise", category: "诊所" },
+            { name: "池州市灵创医疗美容门诊有限公司", city: "池州", type: "franchise", category: "门诊部" },
+            { name: "宜昌伊星医疗美容有限公司", city: "宜昌", type: "franchise", category: "诊所" },
+            { name: "深圳颜美医疗美容门诊部", city: "深圳", type: "franchise", category: "门诊部" },
+            { name: "福鼎铭星双华医疗美容有限公司", city: "福鼎", type: "franchise", category: "诊所" },
+            { name: "吉林市船营区梁氏惟苓医疗美容有限公司", city: "吉林", type: "franchise", category: "门诊部" },
+            { name: "宿迁奕星丽格医疗管理有限公司", city: "宿迁", type: "franchise", category: "门诊部" },
+            { name: "沈阳悦美格美医疗美容诊所有限公司沈河医疗美容诊所", city: "沈阳", type: "franchise", category: "诊所" },
+            { name: "上海椤迪特悦美格皮肤门诊部有限公司", city: "上海", type: "franchise", category: "门诊部" },
+            { name: "天津市美妍医疗美容诊所有限公司", city: "天津", type: "franchise", category: "诊所" },
+            { name: "营口站前亿美医疗美容诊所有限公司", city: "营口", type: "franchise", category: "诊所" },
+            { name: "连云港熙妍荟整形美容医院有限公司", city: "连云港", type: "franchise", category: "诊所" },
+            { name: "汕头市德奥医疗美容有限公司", city: "汕头", type: "franchise", category: "诊所" },
+            { name: "常州璞禾壹曼健康管理有限公司妍龄医疗美容诊所分公司", city: "常州", type: "franchise", category: "诊所" },
+            { name: "南昌鹏爱秀琪医疗医疗美容医院有限公司", city: "南昌", type: "franchise", category: "诊所" },
+            { name: "连云港富鸣健康管理有限公司", city: "连云港", type: "franchise", category: "诊所" },
+            { name: "烟台爱美丽整形美容门诊部有限公司", city: "烟台", type: "franchise", category: "门诊部" },
+            { name: "临沂辰星丽格医疗美容有限公司临沂兰山医疗美容诊所", city: "临沂", type: "franchise", category: "诊所" },
+            { name: "湖北省暮珂医疗美容有限责任公司", city: "武汉", type: "franchise", category: "诊所" },
+            { name: "舟山市赫尔丽格医疗美容有限公司", city: "舟山", type: "franchise", category: "诊所" },
+            { name: "九江领秀医疗美容有限公司", city: "九江", type: "franchise", category: "诊所" },
+            { name: "武汉洪山星薇医疗美容诊所有限公司", city: "武汉", type: "franchise", category: "诊所" },
+            { name: "九江濂溪瑞梦医疗美容有限公司", city: "九江", type: "franchise", category: "诊所" },
+            { name: "兴隆县上颜医疗美容有限公司", city: "兴隆", type: "franchise", category: "诊所" },
+            { name: "张家口芮蒂爱美医疗美容有限责任公司", city: "张家口", type: "franchise", category: "诊所" },
+            { name: "宁夏星美丽格医疗美容有限责任公司", city: "宁夏", type: "franchise", category: "诊所" },
+            { name: "天津市德颜丽格医疗美容诊所有限责任公司", city: "天津", type: "franchise", category: "诊所" },
+            { name: "菏泽恩缇医疗美容有限公司", city: "菏泽", type: "franchise", category: "诊所" },
+            { name: "泸州华尔丽格医疗美容诊所有限公司", city: "泸州", type: "franchise", category: "诊所" },
+            { name: "深圳佳颜医疗美容诊所", city: "深圳", type: "franchise", category: "诊所" },
+            { name: "义乌张小红医疗美容医院有限公司朝阳门门诊部", city: "义乌", type: "franchise", category: "门诊部" },
+            { name: "武汉泽生颜医疗服务有限公司武汉经济技术开发区医疗美容诊所", city: "武汉", type: "franchise", category: "诊所" },
+            { name: "巧家嘉美医疗美容诊所", city: "巧家", type: "franchise", category: "诊所" },
+            { name: "福州市台江区福小曼医疗美容诊所有限公司", city: "福州", type: "franchise", category: "诊所" },
+        ];
+        console.log("加盟机构数:", franchiseOrgs.length);
+
+        let allOrgs = [...directOrgs, ...franchiseOrgs];
+
+        // 城市坐标
+        const cityCoords = {
+            "巧家": [102.93, 26.91],
+            "兴隆": [117.5031, 40.4177],
+            "张家口": [114.8862, 40.8242],
+            "池州": [117.4947, 30.66],
+            "汕头": [116.6819, 23.3541],
+            "福鼎": [120.2194, 27.3243],
+            "潍坊": [119.1622, 36.7069],
+            "宁夏": [106.2782, 38.4664],
+            "邵阳": [111.4692, 27.2378],
+            "阳泉": [113.5803, 37.8569],
+            "三亚": [109.5122, 18.2524],
+            "三明": [117.6352, 26.2654],
+            "三河": [116.842, 39.763],
+            "三门峡": [111.1941, 34.7735],
+            "上海": [121.4737, 31.2304],
+            "上饶": [117.9434, 28.4556],
+            "东莞": [113.7518, 23.0207],
+            "东阳": [120.0908, 29.3086],
+            "中山": [113.3926, 22.5171],
+            "临汾": [111.5189, 36.088],
+            "临沂": [118.3511, 35.1046],
+            "丽江": [100.2291, 26.8754],
+            "乌兰察布": [113.1145, 40.9946],
+            "乌鲁木齐": [87.6168, 43.8256],
+            "乐山": [103.7656, 29.5872],
+            "九江": [115.993, 29.705],
+            "亳州": [115.7783, 33.8693],
+            "仙桃": [113.444, 30.326],
+            "佳木斯": [130.3617, 46.83],
+            "保定": [115.4648, 38.8738],
+            "保山": [99.161, 25.112],
+            "信阳": [114.0921, 32.147],
+            "儋州": [109.5767, 19.5174],
+            "公安县": [112.2329, 30.0588],
+            "六盘水": [104.8305, 26.5918],
+            "兰州": [103.8343, 36.0611],
+            "包头": [110.001, 40.6574],
+            "北京": [116.4074, 39.9042],
+            "北海": [109.1196, 21.4812],
+            "南京": [118.7969, 32.0603],
+            "南充": [106.1106, 30.8378],
+            "南宁": [108.366, 22.817],
+            "南平": [118.1777, 26.6415],
+            "南昌": [115.8579, 28.6829],
+            "南阳": [112.5285, 33.0039],
+            "厦门": [118.0894, 24.4798],
+            "台州": [121.4288, 28.6563],
+            "合肥": [117.283, 31.8612],
+            "吉安": [114.9926, 27.1138],
+            "吉林": [126.55, 43.837],
+            "周口": [114.6499, 33.6265],
+            "呼伦贝尔": [119.7659, 49.2122],
+            "呼和浩特": [111.7497, 40.8427],
+            "咸阳": [108.7109, 34.3456],
+            "哈尔滨": [126.5349, 45.8038],
+            "唐山": [118.1754, 39.6351],
+            "商丘": [115.656, 34.414],
+            "嘉峪关": [98.2773, 39.7865],
+            "四平": [124.3504, 43.1666],
+            "大同": [113.2951, 40.0749],
+            "大庆": [125.1039, 46.5906],
+            "大理": [100.2237, 25.5969],
+            "大连": [121.6147, 38.917],
+            "天水": [105.7244, 34.5789],
+            "天津": [117.2009, 39.0859],
+            "天门": [113.166, 30.653],
+            "太原": [112.5489, 37.8706],
+            "孝感": [113.9169, 30.9269],
+            "宁波": [121.544, 29.8683],
+            "安康": [109.0293, 32.6903],
+            "安阳": [114.3927, 36.0979],
+            "安顺": [105.9472, 26.2455],
+            "定西": [104.5997, 35.5814],
+            "宜宾": [104.643, 28.767],
+            "宜昌": [111.2867, 30.6918],
+            "宜春": [114.3916, 27.8114],
+            "宝鸡": [107.1449, 34.3616],
+            "宿迁": [118.2757, 33.963],
+            "岳阳": [113.0966, 29.3571],
+            "巢湖": [117.7735, 31.6071],
+            "巴彦淖尔": [107.4166, 40.7574],
+            "常州": [119.9742, 31.8116],
+            "常德": [111.6982, 29.0319],
+            "平凉": [106.6889, 35.5429],
+            "平顶山": [113.1927, 33.7663],
+            "广州": [113.2644, 23.1291],
+            "庆阳": [107.6431, 35.7342],
+            "库尔勒": [86.1477, 41.7686],
+            "廊坊": [116.6838, 39.5384],
+            "延安": [109.4898, 36.5853],
+            "开封": [114.3075, 34.7971],
+            "张家界": [110.479, 29.117],
+            "张掖": [100.4496, 38.9259],
+            "徐州": [117.284, 34.2057],
+            "德州": [116.3575, 37.4342],
+            "德阳": [104.3984, 31.131],
+            "恩施": [109.4882, 30.2722],
+            "惠州": [114.4157, 23.1116],
+            "慈溪": [121.2665, 30.1692],
+            "成都": [104.0665, 30.5728],
+            "扬州": [119.4127, 32.3949],
+            "抚州": [116.3582, 27.9487],
+            "新乡": [113.9268, 35.3029],
+            "无锡": [120.3119, 31.4912],
+            "昆山": [120.952, 31.377],
+            "昆明": [102.832, 24.88],
+            "昌吉": [87.308, 44.0114],
+            "普洱": [100.966, 22.8252],
+            "曲靖": [103.7962, 25.4895],
+            "杭州": [120.1551, 30.2741],
+            "松原": [124.8254, 45.1411],
+            "枣庄": [117.3234, 34.8107],
+            "柳州": [109.4115, 24.3146],
+            "株洲": [113.1337, 27.8273],
+            "桂林": [110.2901, 25.2742],
+            "梧州": [111.2791, 23.4769],
+            "榆林": [109.7342, 38.2903],
+            "武威": [102.6347, 37.9283],
+            "武汉": [114.3055, 30.5928],
+            "毕节": [105.2883, 27.3021],
+            "永城": [116.3653, 33.9298],
+            "汉中": [107.023, 33.0677],
+            "汝州": [112.843, 34.168],
+            "沈阳": [123.4315, 41.8057],
+            "沧州": [116.8388, 38.3043],
+            "泉州": [118.6754, 24.8741],
+            "泸州": [105.443, 28.889],
+            "洛阳": [112.434, 34.663],
+            "济宁": [116.5872, 35.4154],
+            "海东": [102.1028, 36.5029],
+            "海口": [110.331, 20.031],
+            "海西": [97.3708, 37.3747],
+            "淄博": [118.0548, 36.8135],
+            "淮安": [119.0153, 33.6104],
+            "深圳": [114.0579, 22.5431],
+            "清河县": [115.4066, 37.0582],
+            "清镇": [106.4682, 26.5371],
+            "温州": [120.6996, 28.0006],
+            "渭南": [109.5096, 34.5024],
+            "湖州": [120.0867, 30.8943],
+            "湘潭": [112.9447, 27.8298],
+            "漯河": [114.046, 33.581],
+            "漳州": [117.6471, 24.5211],
+            "濮阳": [115.0294, 35.7615],
+            "灵宝": [110.896, 34.517],
+            "烟台": [121.4478, 37.4637],
+            "焦作": [113.2418, 35.2159],
+            "牡丹江": [129.6333, 44.5513],
+            "献县": [116.122, 38.1925],
+            "玉林": [110.181, 22.6367],
+            "玉溪": [102.5457, 24.3521],
+            "珠海": [113.5767, 22.2706],
+            "琼海": [110.4664, 19.2463],
+            "白城": [122.8389, 45.6197],
+            "白山": [126.4275, 41.9375],
+            "白银": [104.1387, 36.5452],
+            "百色": [106.6186, 23.9025],
+            "盘锦": [122.07, 41.119],
+            "石家庄": [114.5149, 38.0423],
+            "神木": [110.4864, 38.8351],
+            "福州": [119.2965, 26.0745],
+            "绵阳": [104.6417, 31.4678],
+            "芜湖": [118.3761, 31.3263],
+            "苏州": [120.585, 31.298],
+            "荆州": [112.241, 30.3355],
+            "荆门": [112.199, 31.035],
+            "莆田": [119.0078, 25.454],
+            "萍乡": [113.8546, 27.6229],
+            "营口": [122.2351, 40.6678],
+            "葫芦岛": [120.8374, 40.743],
+            "衡阳": [112.5705, 26.8936],
+            "衢州": [118.8597, 28.97],
+            "襄阳": [112.1441, 32.009],
+            "西双版纳": [100.7979, 22.0017],
+            "西宁": [101.7782, 36.6171],
+            "西安": [108.9543, 34.2664],
+            "许昌": [113.8523, 34.0357],
+            "贵港": [109.5988, 23.1115],
+            "贵阳": [106.6302, 26.6477],
+            "赣州": [114.9351, 25.8315],
+            "赤峰": [118.8869, 42.2575],
+            "辽源": [125.1453, 42.9027],
+            "连云港": [119.2216, 34.5967],
+            "通化": [125.9395, 41.7216],
+            "通辽": [122.2631, 43.6174],
+            "遵义": [106.9373, 27.7271],
+            "邢台": [114.5089, 37.0682],
+            "邯郸": [114.539, 36.6256],
+            "郑州": [113.6254, 34.7466],
+            "郴州": [113.0148, 25.7707],
+            "郸城县": [115.5488, 33.7316],
+            "都匀": [107.5232, 26.2594],
+            "鄂尔多斯": [109.7813, 39.6088],
+            "酒泉": [98.494, 39.7381],
+            "重庆": [106.5516, 29.5628],
+            "金华": [119.6475, 29.0875],
+            "金昌": [102.1878, 38.5203],
+            "钟祥": [112.5898, 31.1676],
+            "钦州": [108.654, 21.9794],
+            "长春": [125.3235, 43.8171],
+            "长沙": [112.9443, 28.228],
+            "长治": [113.1163, 36.1954],
+            "陇南": [104.9216, 33.4011],
+            "青岛": [120.3826, 36.0671],
+            "高阳": [115.8296, 38.6846],
+            "鸡西": [130.9693, 45.2954],
+            "齐齐哈尔": [123.918, 47.3543],
+            "龙岩": [117.0176, 25.0787],
+            "临海": [121.1399, 28.8603],
+            "丽水": [119.9229, 28.452],
+            "利川": [108.9419, 30.2915],
+            "台安": [122.431, 41.388],
+            "河源": [114.6977, 23.7432],
+            "济南": [117.1205, 36.6519],
+            "潮州": [116.6226, 23.6567],
+            "舟山": [122.207, 29.9853],
+            "菏泽": [115.4807, 35.2336],
+            "达州": [107.4682, 31.209],
+            "遂宁": [105.5713, 30.5132],
+            "铁岭": [123.8443, 42.2906],
+            "鞍山": [122.9956, 41.1086],
+            "项城": [114.8757, 33.4677],
+            "义乌": [120.0751, 29.3068],
+            "任丘": [116.1034, 38.6986],
+            "公安": [112.229, 30.0582],
+            "嘉兴": [120.755, 30.7464],
+            "武穴": [115.678, 29.848],
+            "清河": [115.6647, 37.063],
+            "蒙城": [116.5638, 33.2588],
+            "运城": [111.003, 35.023],
+            "邓州": [112.09, 32.682],
+            "郸城": [115.1771, 33.4418],
+            "锦州": [121.135, 41.0845],
+            "黄石": [115.039, 30.2],
+            "龙口": [120.4775, 37.646],
+        
+        };
+
+        // 省份到城市的映射
+        const cityToProvince = {
+            "临海": "浙江省",
+            "丽水": "浙江省",
+            "义乌": "浙江省",
+            "九江": "江西省",
+            "任丘": "河北省",
+            "公安": "湖北省",
+            "兴隆": "河北省",
+            "利川": "湖北省",
+            "北海": "广西壮族自治区",
+            "台安": "辽宁省",
+            "大连": "辽宁省",
+            "孝感": "湖北省",
+            "宁夏": "宁夏回族自治区",
+            "宜昌": "湖北省",
+            "岳阳": "湖南省",
+            "巧家": "云南省",
+            "常州": "江苏省",
+            "平顶山": "河南省",
+            "庆阳": "甘肃省",
+            "张家口": "河北省",
+            "武穴": "湖北省",
+            "汕头": "广东省",
+            "池州": "安徽省",
+            "河源": "广东省",
+            "济南": "山东省",
+            "清河": "河北省",
+            "潍坊": "山东省",
+            "潮州": "广东省",
+            "牡丹江": "黑龙江省",
+            "玉溪": "云南省",
+            "白山": "吉林省",
+            "福鼎": "福建省",
+            "舟山": "浙江省",
+            "荆门": "湖北省",
+            "菏泽": "山东省",
+            "蒙城": "安徽省",
+            "衡阳": "湖南省",
+            "贵阳": "贵州省",
+            "达州": "四川省",
+            "运城": "山西省",
+            "连云港": "江苏省",
+            "遂宁": "四川省",
+            "邓州": "河南省",
+            "郸城": "河南省",
+            "都匀": "贵州省",
+            "鄂尔多斯": "内蒙古自治区",
+            "铁岭": "辽宁省",
+            "锦州": "辽宁省",
+            "鞍山": "辽宁省",
+            "项城": "河南省",
+            "黄石": "湖北省",
+            "龙口": "山东省",
+            "邵阳": "湖南省",
+            "阳泉": "山西省",
+            "永城": "河南省",
+            "通辽": "内蒙古自治区",
+            "信阳": "河南省",
+            "三亚": "海南省",
+            "三河": "河北省",
+            "三门峡": "河南省",
+            "上海": "上海市",
+            "东莞": "广东省",
+            "东阳": "浙江省",
+            "中山": "广东省",
+            "临汾": "山西省",
+            "临沂": "山东省",
+            "乌鲁木齐": "新疆维吾尔自治区",
+            "乐山": "四川省",
+            "亳州": "安徽省",
+            "仙桃": "湖北省",
+            "保山": "云南省",
+            "公安县": "湖北省",
+            "兰州": "甘肃省",
+            "北京": "北京市",
+            "北京朝阳": "北京市",
+            "北京海淀": "北京市",
+            "北京顺义区": "北京市",
+            "南京": "江苏省",
+            "南宁": "广西壮族自治区",
+            "南昌": "江西省",
+            "南阳": "河南省",
+            "厦门": "福建省",
+            "台州": "浙江省",
+            "合肥": "安徽省",
+            "吉林": "吉林省",
+            "周口": "河南省",
+            "呼和浩特": "内蒙古自治区",
+            "哈尔滨": "黑龙江省",
+            "唐山": "河北省",
+            "商丘": "河南省",
+            "嘉兴": "浙江省",
+            "天津": "天津市",
+            "天门": "湖北省",
+            "太原": "山西省",
+            "宁波": "浙江省",
+            "宜宾": "四川省",
+            "宿迁": "江苏省",
+            "巢湖": "安徽省",
+            "常德": "湖南省",
+            "广州": "广东省",
+            "库尔勒": "新疆维吾尔自治区",
+            "廊坊": "河北省",
+            "开封": "河南省",
+            "张家界": "湖南省",
+            "德州": "山东省",
+            "恩施": "湖北省",
+            "惠州": "广东省",
+            "慈溪": "浙江省",
+            "成都": "四川省",
+            "无锡": "江苏省",
+            "昆山": "江苏省",
+            "昆明": "云南省",
+            "昌吉": "新疆维吾尔自治区",
+            "杭州": "浙江省",
+            "枣庄": "山东省",
+            "榆林": "陕西省",
+            "武汉": "湖北省",
+            "汉中": "陕西省",
+            "汝州": "河南省",
+            "沈阳": "辽宁省",
+            "沧州": "河北省",
+            "泸州": "四川省",
+            "济宁": "山东省",
+            "海口": "海南省",
+            "淄博": "山东省",
+            "淮安": "江苏省",
+            "深圳": "广东省",
+            "清河县": "河北省",
+            "清镇": "贵州省",
+            "温州": "浙江省",
+            "湖州": "浙江省",
+            "漯河": "河南省",
+            "灵宝": "河南省",
+            "烟台": "山东省",
+            "焦作": "河南省",
+            "珠海": "广东省",
+            "盘锦": "辽宁省",
+            "石家庄": "河北省",
+            "神木": "陕西省",
+            "福州": "福建省",
+            "芜湖": "安徽省",
+            "苏州": "江苏省",
+            "荆州": "湖北省",
+            "萍乡": "江西省",
+            "营口": "辽宁省",
+            "葫芦岛": "辽宁省",
+            "衢州": "浙江省",
+            "襄阳": "湖北省",
+            "西双版纳": "云南省",
+            "西宁": "青海省",
+            "西安": "陕西省",
+            "许昌": "河南省",
+            "遵义": "贵州省",
+            "邢台": "河北省",
+            "邯郸": "河北省",
+            "郑州": "河南省",
+            "郴州": "湖南省",
+            "郸城县": "河南省",
+            "重庆": "重庆市",
+            "钟祥": "湖北省",
+            "长春": "吉林省",
+            "长沙": "湖南省",
+            "长治": "山西省",
+            "青岛": "山东省",
+            "高阳": "河北省",
+        
+        };
+
+        // 构建省份到城市的反向映射
+        const provinceToCity = {};
+        Object.entries(cityToProvince).forEach(([city, province]) => {
+            if (!provinceToCity[province]) provinceToCity[province] = [];
+            provinceToCity[province].push(city);
+        });
+
+        // ECharts省份名称映射（ECharts返回的省份名不带"省/市/区"后缀）
+        const echartsProvinceNameMap = {
+            "北京": "北京市", "天津": "天津市", "上海": "上海市", "重庆": "重庆市",
+            "河北": "河北省", "山西": "山西省", "辽宁": "辽宁省",
+            "吉林": "吉林省", "黑龙江": "黑龙江省", "江苏": "江苏省", "浙江": "浙江省",
+            "安徽": "安徽省", "福建": "福建省", "江西": "江西省", "山东": "山东省",
+            "河南": "河南省", "湖北": "湖北省", "湖南": "湖南省", "广东": "广东省",
+            "广西": "广西壮族自治区", "海南": "海南省", "四川": "四川省", "贵州": "贵州省",
+            "云南": "云南省", "西藏": "西藏", "陕西": "陕西省", "甘肃": "甘肃省",
+            "青海": "青海省", "宁夏": "宁夏", "新疆": "新疆维吾尔自治区",
+            // 港澳台（如需要）
+            "香港": "香港", "澳门": "澳门", "台湾": "台湾",
+            "内蒙古": "内蒙古自治区"
+};
+
+        let currentType = 'all', currentRegion = 'all', currentRegionType = 'city', searchKeyword = '';
+
+        document.addEventListener('DOMContentLoaded', function() {
+            initStats();
+            initMap();
+            initRegionFilters();
+            renderOrgList();
+        });
+
+        function initStats() {
+            const realOrgs = allOrgs.filter(org => org.category !== '待加盟');
+            const realDirect = directOrgs.filter(org => org.category !== '待加盟');
+            const realFranchise = franchiseOrgs.filter(org => org.category !== '待加盟');
+            const cities = [...new Set(realOrgs.map(o => o.city))].filter(c => c !== '全国').length;
+            // 供应链机构数量（不计入地图和名单，但计入总数）
+            const supplyChainCount = 58; // 供应链合作伙伴并入品牌加盟口径
+            animateNumber('total-orgs', realOrgs.length + supplyChainCount);
+            animateNumber('direct-orgs', realDirect.length);
+            animateNumber('franchise-orgs', realFranchise.length + supplyChainCount);
+            animateNumber('city-count', cities);
+        }
+
+        function animateNumber(elementId, target) {
+            const el = document.getElementById(elementId);
+            let current = 0;
+            const increment = target / 30;
+            const timer = setInterval(() => {
+                current += increment;
+                if (current >= target) { current = target; clearInterval(timer); }
+                el.textContent = Math.floor(current);
+            }, 30);
+        }
+
+        function initMap() {
+            const chart = echarts.init(document.getElementById('china-map'));
+            function doInit() {
+                if (!window.chinaMapLoaded) { setTimeout(doInit, 50); return; }
+                if (!echarts.getMap('china')) { console.error('地图未加载'); return; }
+                updateMap(chart);
+            }
+            doInit();
+            window.addEventListener('resize', () => chart.resize());
+        }
+
+        function updateMap(chart) {
+            const realOrgs = allOrgs.filter(org => org.category !== '待加盟');
+            const cityStats = {};
+            realOrgs.forEach(org => {
+                const city = org.city;
+                if (city === '全国') return;
+                if (!cityStats[city]) cityStats[city] = { total: 0, direct: 0, franchise: 0 };
+                cityStats[city].total++;
+                if (org.type === 'direct') cityStats[city].direct++;
+                else cityStats[city].franchise++;
+            });
+
+            const scatterData = Object.entries(cityStats).map(([city, stats]) => ({
+                name: city,
+                value: [...cityCoords[city] || [0,0], stats.total, stats.direct, stats.franchise],
+                cityStats: stats
+            })).filter(d => d.value[0] !== 0);
+
+            const option = {
+                backgroundColor: 'transparent',
+                tooltip: {
+                    trigger: 'item',
+                    backgroundColor: 'rgba(255,255,255,0.95)',
+                    borderColor: '#0d2c54',
+                    borderWidth: 1,
+                    padding: 12,
+                    textStyle: { color: '#333' },
+                    formatter: function(params) {
+                        if (params.data && params.data.cityStats) {
+                            const city = params.name;
+                            const stats = params.data.cityStats;
+                            const cityOrgs = realOrgs.filter(o => o.city === city);
+                            const orgList = cityOrgs.slice(0, 4).map(o => `<div class="text-xs">${o.name}</div>`).join('');
+                            const more = cityOrgs.length > 4 ? `<div class="text-xs text-gray-400">...及其他${cityOrgs.length-4}家</div>` : '';
+                            return `<div style="min-width:180px">
+                                <div style="font-size:15px;font-weight:bold;color:#0d2c54;margin-bottom:8px;border-bottom:1px solid #e2e8f0;padding-bottom:6px;">${city}</div>
+                                <div style="font-size:13px;margin-bottom:6px;"><b>${stats.total}</b>家机构 <span class="text-gray-500">直营${stats.direct} | 加盟${stats.franchise}</span></div>
+                                <div style="margin-top:8px;">${orgList}${more}</div>
+                            </div>`;
+                        }
+                        return params.name;
+                    }
+                },
+                geo: {
+                    map: 'china',
+                    roam: true,
+                    zoom: 1.2,
+                    scaleLimit: { min: 1, max: 4 },
+                    label: { show: false },
+                    itemStyle: {
+                        areaColor: '#e8ecf0',
+                        borderColor: '#c5ccd6',
+                        borderWidth: 0.5
+                    },
+                    emphasis: {
+                        itemStyle: { areaColor: '#d0dbe5' },
+                        label: { show: false }
+                    }
+                },
+                series: [
+                    {
+                        name: '机构分布',
+                        type: 'scatter',
+                        coordinateSystem: 'geo',
+                        data: scatterData,
+                        symbol: 'circle',
+                        symbolSize: function(val) { return Math.max(8, Math.min(25, val[2] * 3)); },
+                        itemStyle: {
+                            color: function(params) {
+                                return params.value[3] / params.value[2] > 0.5 ? '#4a6fa5' : '#a67c52';
+                            },
+                            shadowBlur: 5,
+                            shadowColor: 'rgba(0,0,0,0.15)'
+                        },
+                        emphasis: { scale: 1.4 }
+                    },
+                    {
+                        type: 'effectScatter',
+                        coordinateSystem: 'geo',
+                        data: scatterData.filter(d => d.value[2] >= 5),
+                        symbol: 'circle',
+                        symbolSize: function(val) { return Math.max(10, Math.min(30, val[2] * 3)); },
+                        showEffectOn: 'render',
+                        rippleEffect: { brushType: 'stroke', scale: 2 },
+                        itemStyle: { color: '#4a6fa5', shadowBlur: 5, shadowColor: 'rgba(0,0,0,0.15)' },
+                        zlevel: 1
+                    }
+                ]
+            };
+            chart.setOption(option, true);
+            chart.on('click', function(params) {
+                if (params.componentType === 'geo' && params.name) {
+                    // 点击省份区域
+                    showProvinceModal(params.name);
+                } else if ((params.componentSubType === 'scatter' || params.componentSubType === 'effectScatter') && params.name) {
+                    // 点击城市点
+                    if (cityStats[params.name]) {
+                        const stats = cityStats[params.name];
+                        showCityModal(params.name, stats.total, stats.direct, stats.franchise);
+                    }
+                }
+            });
+        }
+
+        function initRegionFilters() {
+            const realOrgs = allOrgs.filter(org => org.category !== '待加盟');
+            const container = document.getElementById('region-filters');
+
+            // 添加省份按钮（按机构数量排序）
+            const provinceStats = {};
+            realOrgs.forEach(org => {
+                const province = cityToProvince[org.city];
+                if (province) {
+                    if (!provinceStats[province]) provinceStats[province] = { count: 0, cities: new Set() };
+                    provinceStats[province].count++;
+                    provinceStats[province].cities.add(org.city);
+                }
+            });
+
+            const sortedProvinces = Object.entries(provinceStats)
+                .sort((a, b) => b[1].count - a[1].count)
+                .map(([province]) => province);
+
+            sortedProvinces.forEach(province => {
+                const btn = document.createElement('button');
+                btn.className = 'filter-btn px-4 py-2 rounded-full border border-gray-200 font-medium text-xs transition';
+                btn.dataset.region = province;
+                btn.dataset.type = 'province';
+                btn.onclick = () => filterByRegion(province, 'province');
+                btn.textContent = province;
+                container.appendChild(btn);
+            });
+
+            // 添加城市按钮
+            const cities = [...new Set(realOrgs.map(o => o.city))].sort();
+            cities.forEach(city => {
+                const btn = document.createElement('button');
+                btn.className = 'filter-btn px-4 py-2 rounded-full border border-gray-200 font-medium text-xs transition';
+                btn.dataset.region = city;
+                btn.dataset.type = 'city';
+                btn.onclick = () => filterByRegion(city, 'city');
+                btn.textContent = city;
+                container.appendChild(btn);
+            });
+        }
+
+        function filterByType(type) {
+            currentType = type;
+            document.querySelectorAll('.filter-btn[data-type]').forEach(btn => {
+                btn.classList.toggle('active', btn.dataset.type === type);
+                if (btn.dataset.type === type) {
+                    btn.style.backgroundColor = '#0d2c54';
+                    btn.style.color = 'white';
+                } else {
+                    btn.style.backgroundColor = '';
+                    btn.style.color = '';
+                }
+            });
+            renderOrgList();
+        }
+
+        function filterByRegion(region, regionType = null) {
+            currentRegion = region;
+            currentRegionType = regionType || (cityToProvince[region] ? 'city' : 'province');
+            document.querySelectorAll('.filter-btn[data-region]').forEach(btn => {
+                const isActive = btn.dataset.region === region;
+                btn.classList.toggle('active', isActive);
+                btn.style.backgroundColor = isActive ? '#0d2c54' : '';
+                btn.style.color = isActive ? 'white' : '';
+            });
+            renderOrgList();
+        }
+
+        function searchOrgs(keyword) {
+            searchKeyword = keyword.toLowerCase();
+            renderOrgList();
+        }
+
+        // 支持 ?q= 搜索词直达（首页 SearchAction 深链）
+        window.addEventListener('DOMContentLoaded', () => {
+            const q = new URLSearchParams(location.search).get('q');
+            if (!q) return;
+            const el = document.getElementById('search-input');
+            if (el) {
+                el.value = q;
+                searchOrgs(q);
+                el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+        });
+
+        function renderOrgList() {
+            const container = document.getElementById('org-list');
+            const noResult = document.getElementById('no-result');
+            let filtered = allOrgs.filter(org => {
+                const matchType = currentType === 'all' || org.type === currentType;
+                let matchRegion = currentRegion === 'all';
+                if (!matchRegion && currentRegionType === 'province') {
+                    // 省份筛选：检查机构所在城市是否属于该省份
+                    const orgProvince = cityToProvince[org.city];
+                    matchRegion = orgProvince === currentRegion;
+                } else if (!matchRegion) {
+                    // 城市筛选
+                    matchRegion = org.city === currentRegion;
+                }
+                const matchSearch = searchKeyword === '' || org.name.toLowerCase().includes(searchKeyword);
+                return matchType && matchRegion && matchSearch;
+            });
+
+            // 按类型排序：加盟机构排在直营机构前面
+            filtered.sort((a, b) => {
+                if (a.type === b.type) {
+                    return a.name.localeCompare(b.name, 'zh-CN');
+                }
+                return a.type === 'franchise' ? -1 : 1;
+            });
+
+            if (filtered.length === 0) {
+                container.innerHTML = '';
+                noResult.classList.remove('hidden');
+                return;
+            }
+            noResult.classList.add('hidden');
+            container.innerHTML = filtered.map(org => {
+                const bgColor = org.type === 'direct' ? 'bg-[#4a6fa5]' : 'bg-[#a67c52]';
+                const badgeColor = org.type === 'direct' ? 'bg-[#4a6fa5]' : 'bg-[#a67c52]';
+                return `<div class="org-card rounded-lg p-4 border border-gray-200 bg-white">
+                    <div class="flex items-start gap-3">
+                        <div class="${bgColor} w-10 h-10 rounded-lg flex items-center justify-center text-white shrink-0">
+                            <i class="fa-solid fa-hospital"></i>
+                        </div>
+                        <div class="flex-1 min-w-0">
+                            <span class="px-2 py-0.5 rounded text-[10px] font-medium text-white ${badgeColor}">${org.type === 'direct' ? '直营' : '加盟'}</span>
+                            <h4 class="font-bold text-gray-800 leading-tight line-clamp-2 text-sm mt-2">${org.name}</h4>
+                            <p class="text-gray-500 text-xs mt-2"><i class="fa-solid fa-location-dot mr-1"></i>${org.city} · ${org.category}</p>
+                        </div>
+                    </div>
+                </div>`;
+            }).join('');
+        }
+
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const icon = document.getElementById('menu-icon');
+            menu.classList.toggle('open');
+            icon.classList.toggle('fa-xmark');
+            icon.classList.toggle('fa-bars');
+        }
+
+        function handleShare() {
+            const qrImg = document.getElementById('share-qr');
+            bccSetQR(qrImg, window.location.href, '#4a6fa5');
+            document.getElementById('share-overlay').style.display = 'block';
+        }
+
+        function closeShare() {
+            document.getElementById('share-overlay').style.display = 'none';
+        }
+
+        function copyLink() {
+            navigator.clipboard.writeText(window.location.href).then(() => alert('链接已复制！'));
+        }
+
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeShare();
+                closeOrgModal();
+            }
+        });
+
+        // 机构统计弹窗
+        function showOrgModal(title, subtitle, stats, orgList, type) {
+            const modal = document.getElementById('org-modal');
+            const modalTitle = document.getElementById('modal-title');
+            const modalSubtitle = document.getElementById('modal-subtitle');
+            const modalStatsTotal = document.getElementById('modal-stats-total');
+            const modalStatsDirect = document.getElementById('modal-stats-direct');
+            const modalStatsFranchise = document.getElementById('modal-stats-franchise');
+            const modalBody = document.getElementById('modal-body');
+
+            modalTitle.textContent = title;
+            modalSubtitle.textContent = subtitle;
+            modalStatsTotal.textContent = stats.total;
+            modalStatsDirect.textContent = stats.direct;
+            modalStatsFranchise.textContent = stats.franchise;
+
+            let html = '';
+            if (type === 'city') {
+                // 城市详情：显示机构列表
+                const directOrgs = orgList.filter(o => o.type === 'direct');
+                const franchiseOrgs = orgList.filter(o => o.type === 'franchise');
+
+                if (directOrgs.length > 0) {
+                    html += '<div style="margin-bottom: 16px;"><span class="inline-block px-3 py-1 rounded-full bg-gradient-to-r from-[#4a6fa5] to-[#2d5a7a] text-white text-xs font-bold">直营机构</span></div>';
+                    directOrgs.forEach(org => {
+                        html += `
+                            <div class="org-item">
+                                <div class="org-icon direct">
+                                    <i class="fa-solid fa-hospital"></i>
+                                </div>
+                                <div class="org-info">
+                                    <div class="org-name">${org.name}</div>
+                                    <div class="org-detail">${org.category} <span class="org-badge direct">直营</span></div>
+                                </div>
+                            </div>
+                        `;
+                    });
+                }
+
+                if (franchiseOrgs.length > 0) {
+                    html += '<div style="margin-bottom: 16px;"><span class="inline-block px-3 py-1 rounded-full bg-gradient-to-r from-[#f5a623] to-[#d97706] text-white text-xs font-bold">加盟机构</span></div>';
+                    franchiseOrgs.forEach(org => {
+                        html += `
+                            <div class="org-item">
+                                <div class="org-icon franchise">
+                                    <i class="fa-solid fa-hospital"></i>
+                                </div>
+                                <div class="org-info">
+                                    <div class="org-name">${org.name}</div>
+                                    <div class="org-detail">${org.category} <span class="org-badge franchise">加盟</span></div>
+                                </div>
+                            </div>
+                        `;
+                    });
+                }
+            } else {
+                // 省份详情：显示城市列表
+                html += '<div class="cities-list">';
+                orgList.forEach(city => {
+                    const cityStats = city.stats || { total: 0, direct: 0, franchise: 0 };
+                    html += `
+                        <div class="city-item" onclick="showCityModal('${city.name}', ${cityStats.total}, ${cityStats.direct}, ${cityStats.franchise});">
+                            <div class="city-name">${city.name}</div>
+                            <div class="city-count">${cityStats.total}家机构 <span style="color: #4a6fa5;">直营${cityStats.direct}</span> <span style="color: #f5a623;">加盟${cityStats.franchise}</span></div>
+                        </div>
+                    `;
+                });
+                html += '</div>';
+            }
+
+            modalBody.innerHTML = html;
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeOrgModal() {
+            const modal = document.getElementById('org-modal');
+            modal.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        function showCityModal(cityName, total, direct, franchise) {
+            const cityOrgs = allOrgs.filter(org => org.city === cityName && org.category !== '待加盟');
+            const stats = { total, direct, franchise };
+            showOrgModal(cityName, `共有${total}家机构`, stats, cityOrgs, 'city');
+        }
+
+        function showProvinceModal(provinceName) {
+            // 将ECharts省份名转换为我们内部使用的省份名
+            const internalProvinceName = echartsProvinceNameMap[provinceName] || provinceName;
+            // 获取省份下的所有城市
+            const cities = provinceToCity[internalProvinceName] || [];
+            if (cities.length === 0) {
+                alert(`${provinceName}地区暂无机构数据`);
+                return;
+            }
+
+            // 获取该省份的所有机构
+            const provinceOrgs = allOrgs.filter(org =>
+                org.category !== '待加盟' && cities.includes(org.city)
+            );
+
+            // 统计每个城市的机构数量
+            const cityData = [];
+            cities.forEach(city => {
+                const cityOrgs = provinceOrgs.filter(org => org.city === city);
+                if (cityOrgs.length > 0) {
+                    const stats = {
+                        total: cityOrgs.length,
+                        direct: cityOrgs.filter(o => o.type === 'direct').length,
+                        franchise: cityOrgs.filter(o => o.type === 'franchise').length
+                    };
+                    cityData.push({ name: city, stats: stats });
+                }
+            });
+
+            // 按机构数量排序
+            cityData.sort((a, b) => b.stats.total - a.stats.total);
+
+            const totalStats = {
+                total: provinceOrgs.length,
+                direct: provinceOrgs.filter(o => o.type === 'direct').length,
+                franchise: provinceOrgs.filter(o => o.type === 'franchise').length
+            };
+
+            showOrgModal(provinceName, `共${cities.length}个城市`, totalStats, cityData, 'province');
+        }
+    </script>
+
+    <!-- 机构统计弹窗 -->
+    <div id="org-modal" class="modal-overlay" onclick="closeOrgModal()">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <div class="modal-header">
+                <h3 class="modal-title" id="modal-title">地区机构</h3>
+                <p class="modal-subtitle" id="modal-subtitle">机构详情</p>
+                <button class="modal-close" onclick="closeOrgModal()">&times;</button>
+            </div>
+            <div class="modal-stats">
+                <div class="stat-item">
+                    <div class="stat-number" id="modal-stats-total">0</div>
+                    <div class="stat-label">总计</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" id="modal-stats-direct">0</div>
+                    <div class="stat-label">直营</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" id="modal-stats-franchise">0</div>
+                    <div class="stat-label">加盟</div>
+                </div>
+            </div>
+            <div class="modal-body scrollbar-custom" id="modal-body">
+                <!-- 动态内容 -->
+            </div>
+        </div>
+    </div>
+
+    <!-- 移动端底部导航栏 -->
+    
+    <script src="/js/wx-share.js" defer></script><div class="wxu-bar" aria-label="快捷操作">
+        <a href="bcc-maps.html"><i class="fa-solid fa-map-location-dot"></i>机构分布</a>
+        <a class="hot" href="join.html"><i class="fa-solid fa-file-signature"></i>我要加盟</a>
+        <a href="tel:13501166830"><i class="fa-solid fa-phone-volume"></i>加盟咨询</a>
+    </div>
+</body>
+</html>
